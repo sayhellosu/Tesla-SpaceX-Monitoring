@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:45:21.080Z",
+ "updated": "2026-12-02T18:24:31.826Z",
  "earnings": {
   "TSLA": {
    "Q3-2026": {
@@ -190,6 +190,13 @@
  ],
  "news": [
   {
+   "title": "Prediction: This Is What Tesla Stock Will Do the Day a SpaceX Merger Is Announced",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbmY2aV93QVc4RGQxNTlFMHlRUDJFOVFOU2FBaVhFTTRTMjZHZERXc3c0UThhcGtkSkM0aXhQelpIQ3Voel9LbFh0dXVmYmZzOHk4TkFYbENOeWk5RUp1NUpOVk1IS0M0X2diR2l0ODM0VFpCNDNKT2JPSUJVb2hiUk5kTVVfVk9WNkRPRk9rSTJJZWxFNzBLM0Rfb1RTSE0?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-02T17:25:02.000Z",
+   "q": "Tesla SpaceX merger"
+  },
+  {
    "title": "Tesla and SpaceX merger talks could tighten Musk’s control",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDUnJmNGM2YUFjMzNGdUt3U3RXbF9VRTZaX0lhN2NCbDhpeXdEWG04Q1BXUEs2X2hMZlF5NUc0a1AtZDFmcG5oLVZDNzRRdnVYcU9YYW9pVUlDYTVOZjZ5bE4yS1BIclRUdmpsbm1PSEQwRnQzYnRYcQ?oc=5",
    "source": "The Rundown AI",
@@ -204,18 +211,18 @@
    "q": "Tesla SpaceX merger"
   },
   {
+   "title": "Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNemQyTXJaRFZSMVBUNzFGNXZOcThFOExGVmJPa2ZlS09QVDJ2QVVadHZ3T2lwMEZHXzl5NV9xdXJZaE1XWEZnODVIal91cVdJTnpDMnhxWFhSNUtyMGk2UVlQMFBTYW0wQmh3cWVZbXpmYXY2YlYybnFrcUEweWNvbVpNX05DQng5eVdLdS1MQm5fMk9OMC14NGR6NA?oc=5",
+   "source": "Electrek",
+   "date": "2026-12-02T14:59:00.000Z",
+   "q": "Tesla SpaceX merger"
+  },
+  {
    "title": "SpaceX's AI Ambitions Face Skepticism as $44 Billion Debt Package and Lockup Expiry Loom",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4ZUtsZVI4b3hURndhc1VrSDl0dFhyb3ZueDJEcGI1UXZxb1ZrQU5EbXB6TldDS0hPUm1XdGtjUXpoYWZGUE1LRk5FSFBUQWVua0REcTBsaGgyNG8tbk5xWGZHWUZTUV9hTWVPMVhnS0dydkF0TFE?oc=5",
    "source": "BigGo Finance",
    "date": "2026-12-02T14:35:00.000Z",
    "q": "SpaceX SPCX lock-up"
-  },
-  {
-   "title": "SpaceX-Tesla Merger May Be Surprisingly Easy to Pull Off, Merger Expert Says",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNzZwVE5rYWZrX09EX1BtRGt0UG9hTEM4S3FlazgtbVJVNFRESTlNQlIydVBGMDlTRU53eVVzZE44eUduX21VNVE0eHYxVmZibFVXUG51U1hQRy0xZUh6cTUtSWpORDJJYVRqeVU3MkR6LUt4akFqcm5hUVFhNnM1aDN5dzFUZGpvYjVTRDhxY095SVhuaHNyWDdEQmFNWmxzQzhn?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-02T14:21:26.000Z",
-   "q": "Tesla SpaceX merger"
   },
   {
    "title": "Can Tesla's Services Business Become a Key Earnings Driver?",
@@ -309,11 +316,25 @@
    "q": "Tesla SpaceX merger"
   },
   {
+   "title": "Musk Says SpaceX and Tesla Are “Probably” Better Together. SpaceX Just Grew Revenue 161%",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzN2UmZfeGFPUzV4LUg4dVAwS3ZGdHd6VkJUY1hYdWRuVUpfY0lNUjN1ODBaRURFZDVLUS1zd2ZxTGdZSm9EVkhHMlFlSWJqdnhUV0plSnFLNzJTZ3F5Nk5XZUp1NlZZODBOSVNLY0JUQ2d1NkhZLXVMQy1XRzdRZW92cUhLb0c0c1AybnU1aE5MYjdQVDk1ZExEeUpwbXJZZTVyVFBENklXd1JXSS1R?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-02T04:50:56.000Z",
+   "q": "SpaceX SPCX earnings"
+  },
+  {
    "title": "Musk Says Tesla’s FSD Is “GTA IRL.” Take-Two Sells the Real Thing",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWGx6M00wUXU0SzRzYlFWTkF1cVFmWTVxb3pFeGplWFduZGFpUkJBeTQ2eXMzMkNTaGcwUFBPbkxCV3RBSFZKVHJMV21EZF9Hb1FFT2RkMVJTazBLNHFhT0RQYmpPRTl0UEVHV2NWSEh6M0ZNdE9mMG1iZm5fSmxTSElBaWprSFdyUjRYaEQtRWNBTmdPVThWamhB?oc=5",
    "source": "TIKR.com",
    "date": "2026-12-02T04:41:15.000Z",
    "q": "Tesla TSLA earnings"
+  },
+  {
+   "title": "SpaceX Has Up to 80% of the Launch Market and “Needs a New Use Case.” Orbital Compute Is It",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbDN3S1JubzR0MWgyOVkwUm9PWm5rY3dYSnhGQm1CYjFxYW9xS2VTbVJnQ0pTeU4wbHY3VzBvVElWZW9VcWJBSHFtbzQ0TmpVNU5rVm5KSmJwREJYNEtXVlE5cXY2b1plMWlmNFJkLWM3LWNtSFJYdHk1QjFOZ3ZBRmprQUxwSlZTVzBBb3hDZmpEd0tGUldUNDh1SHZQdE9sb0tXLUFDaVdZVy1Tam1yMzc2NA?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-02T04:41:15.000Z",
+   "q": "SpaceX SPCX earnings"
   },
   {
    "title": "Tesla SpaceX Merger: Gary Black Says There’s Only One Deal That Makes Mathematical Sense",
@@ -342,27 +363,6 @@
    "source": "조선일보",
    "date": "2026-12-02T01:51:36.000Z",
    "q": "Tesla SpaceX merger"
-  },
-  {
-   "title": "SpaceX Stock Price Forecast: AI Business to Become Core of Revenue Growth, Stock Expected to Rise to $172",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObElQSDhtaHVBSDhCYVpPaGtrREFJeWZKZFpOZUVfaHJUeDFTbUtVSE44N1BaWjFZN1FHX05kSy1CZERvQUt0ZlRYa2pPU3NXSDdsRkdzbGFVRWxUc2M2TmxPRUI0QnQwNDVJQUtsVjV6NE5MSWljT3Uwc2RYOVB4a2JxZzBhSklMTkg5Z1RIbDluMmNxdUd5RmxVNGMxLWtRaDBtYnBWWTROSE50SjVoQllKYms?oc=5",
-   "source": "TradingKey",
-   "date": "2026-12-02T01:08:00.000Z",
-   "q": "SpaceX SPCX earnings"
-  },
-  {
-   "title": "Musk Says FSD V15’s Leap Is “25 Times,” Not 25%. Tesla’s Robotaxi Rivals Should Pay Attention",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSzhHeUNtNVdBUFdzRFFoWjJSLVFDY0pvNV91ZUtuMTFUSUpNa2RjTTJCbnZCNXY4TnFmbFBaNGthV3J0YnNkQm81d1NZVVNMbWlGZ2U0U20xUHVRRnV6a1BuWTBNenpuNnk1RUFXNjJrYWZFVkZ5Y1g2ZXdBYzRERGItQkVodkNCcEt6QlVBWjZ4czdLOVFVUHQxT3lOWGFKeU55eEt1Y1h6Z3lGMmVjTnBUSUFsQXF4STh1Z3RMU1o0Q0U?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-01T23:37:30.000Z",
-   "q": "Tesla TSLA earnings"
-  },
-  {
-   "title": "SpaceX Has Up to 80% of the Launch Market and “Needs a New Use Case.” Orbital Compute Is It",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcWIwdWZXZ3dxV0dZLVlxNGNIWWZ2eUIySXhZeGRINXpBS1RFT2I3QnFTbVhuMVRyODZLcXhaVGZXaUktWkVlWjg5MHJRSUtJVFZuZ1JtOTdRWW9ET25DSjIzd0xaOUNiRkYxcHJSWlJwN09UUGxEQ0Y0MFJVMjlkU2Z5RzdVemdraUdEczZhWGp4cGZSVzVJUjI5eVR4NlJiMXh0eUdWTTVHMm4zTkRGR01BT1Q0aEZOM2Z2ZVkxSlpDU011?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-01T23:37:30.000Z",
-   "q": "SpaceX SPCX earnings"
   }
  ],
  "prices": {
@@ -984,8 +984,8 @@
    },
    {
     "date": "2026-12-02",
-    "close": 423.45,
-    "high": 424.59
+    "close": 424.89,
+    "high": 425.56
    }
   ],
   "SPCX": [
@@ -1586,8 +1586,8 @@
    },
    {
     "date": "2026-12-02",
-    "close": 138.29,
-    "high": 138.78
+    "close": 139.03,
+    "high": 139.54
    }
   ]
  }
