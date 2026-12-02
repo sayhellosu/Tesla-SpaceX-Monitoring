@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:49:10.784Z",
+ "updated": "2026-12-02T17:02:27.695Z",
  "earnings": {
   "TSLA": {
    "Q3-2026": {
@@ -204,6 +204,13 @@
    "q": "Tesla SpaceX merger"
   },
   {
+   "title": "Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNemQyTXJaRFZSMVBUNzFGNXZOcThFOExGVmJPa2ZlS09QVDJ2QVVadHZ3T2lwMEZHXzl5NV9xdXJZaE1XWEZnODVIal91cVdJTnpDMnhxWFhSNUtyMGk2UVlQMFBTYW0wQmh3cWVZbXpmYXY2YlYybnFrcUEweWNvbVpNX05DQng5eVdLdS1MQm5fMk9OMC14NGR6NA?oc=5",
+   "source": "Electrek",
+   "date": "2026-12-02T14:59:00.000Z",
+   "q": "Tesla SpaceX merger"
+  },
+  {
    "title": "SpaceX's AI Ambitions Face Skepticism as $44 Billion Debt Package and Lockup Expiry Loom",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4ZUtsZVI4b3hURndhc1VrSDl0dFhyb3ZueDJEcGI1UXZxb1ZrQU5EbXB6TldDS0hPUm1XdGtjUXpoYWZGUE1LRk5FSFBUQWVua0REcTBsaGgyNG8tbk5xWGZHWUZTUV9hTWVPMVhnS0dydkF0TFE?oc=5",
    "source": "BigGo Finance",
@@ -307,13 +314,6 @@
    "source": "Yahoo Finance",
    "date": "2026-12-02T07:07:00.000Z",
    "q": "Tesla SpaceX merger"
-  },
-  {
-   "title": "Space Exploration Technologies Corp. (SPCX) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mRHFBcDFldmxyZHp2LTB2Z0hUM0R6Y0l2akcyU1NjVXN2YW9wYVVTRFUtdnRIM1JTd1llcDVKcFhobkowNUZxNVlYSE1NZ2Z6OUE?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "date": "2026-12-02T06:58:27.000Z",
-   "q": "SpaceX SPCX earnings"
   },
   {
    "title": "Tesla SpaceX Merger: Black Cites 191x vs 32x P/E",
@@ -984,7 +984,7 @@
    },
    {
     "date": "2026-12-02",
-    "close": 422.83,
+    "close": 422.87,
     "high": 424.59
    }
   ],
@@ -1586,7 +1586,7 @@
    },
    {
     "date": "2026-12-02",
-    "close": 138.01,
+    "close": 137.91,
     "high": 138.78
    }
   ]
