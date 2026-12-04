@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:14:15.705Z",
+ "updated": "2026-12-04T02:12:15.243Z",
  "earnings": {
   "TSLA": {
    "Q3-2026": {
@@ -190,6 +190,41 @@
  ],
  "news": [
   {
+   "title": "Tesla (TSLA) Stock Price: Dec 2 Close $424.59",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05emd1TXZzNDJadS1fQnNhUGZ0bGlVVURIY3VheDdLcEs4MjM0X082WGhJdFVvUS1pMnBmclc0eUZXTk9xbWZjMjRIN2RBWFVYSkZCWXBtYw?oc=5",
+   "source": "Gotrade",
+   "date": "2026-12-04T00:50:30.000Z",
+   "q": "Tesla TSLA earnings"
+  },
+  {
+   "title": "Tesla is exploring a merger with SpaceX, the automaker’s board chair said at its annual meeting.\n\nThe two companies headed by Elon Musk could soon combine if the firms, each worth more than $1 trillion, reach an agreement.",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR3FNS25yaTBqRG40eXI2ZjNZTU93UmNJRkFRX0gxM0t1a3FMUXlkdTZfSXhlYXQzSWtIQm4yWHhqNU9vTkNXampkTl9ZQ0pKME5hWnhEUGhEaGxwQk1KSzROUUV1Um5TbE9ZNnRHaWZWSmNZT3RpNjZXZERkcm5DZ1JBSnQ5NExObEgwaThaWDlKN2ZfRWd1UW1yN0d6RTM2OEhWdGtsaGY1TDE0WmJqSDFleUtKYTZTaXpRbFhWc3ZkUDh5SDFUaVRmUko0SFc2eWNZSWxTNmpyOHJn?oc=5",
+   "source": "Facebook",
+   "date": "2026-12-04T00:45:02.000Z",
+   "q": "Tesla SpaceX merger"
+  },
+  {
+   "title": "JPMorgan Is ‘Increasingly Positive’ On SpaceX’s Grok-Cursor Push – Sees 75% Potential Upside In SPCX Stock",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcTJrUDRFQnVtYWE4a1dqWE95V3dRbS0wTGNtQXNydHJEMk56UHIxbHNOZ0N0dkF3LXkwUVJEaEpqVWtLbUNVNWp5ekFwQ3E1bGFCWEwtWnh6SXlraEdNZWVBZGN4XzA5SVRJMVNXTFNqYjdDdzRrNk5Ibk5qRkFHWjd3N1ZiTFVYQTQySTdiejVEQ1hTV2JFWmUwSXZKYkllc1lEaHh2Nm5iby1leDJLZXg2dVVTSVF1dVpBOHFCVzRfYkpkNU5vdkJCQUg4MGxzNUduWDJKenpieThQUThFY0xZZk1pUl8wV0dLM0NLcFNSWlFxVHlpMUtFcw?oc=5",
+   "source": "Stocktwits",
+   "date": "2026-12-04T00:34:14.000Z",
+   "q": "SpaceX SPCX earnings"
+  },
+  {
+   "title": "Tesla, SpaceX yet to agree on mega merger",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTJfZzZlcHJGa1NPUFNGZWxmTHRrRzhKaUU4bkFJbVpmeGVoTjh3ZmRFSWVzb0VCbXN5VTh6bF9HY3dTWmI4MEx2WlpxV05Vdng2UUlTeTZJbmhVbG5leWRTaXQ1SzNLMTZrd0hzMmZBVUJFY1NCSmppWTJhN0dZMlIxaU95dVEyb0ZlNUJqMjZ2TUFkY1pydHVNRnZDbmVwZ2h4RWFzbzJHNlFV?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-04T00:01:17.000Z",
+   "q": "Tesla SpaceX merger"
+  },
+  {
+   "title": "Tesla leaves shareholders in the dark on potential SpaceX merger",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWXAydUJ4bzRnclJsSVpmQ2RiV0NXaUhnSndRZG9STngzQ1FvRXhCQ3NIeVExV0loYnZrWHJrS3AtcHBaSnN3UnpGdDhMSjZBRVlJOWpjSE1Qam9GU212Z1FFOTgyQjVYdzVqcENMaTBKQXRGNTVob0FyVVJrSDg4aHd5cDlaZVc4SFF3THZpbmFJcUFEQjZZajVpUGFDM0wxYXhjYTVrTTlvT2d4cXBBSllUMnMwcjJYU3RKM1hwanh2UQ?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-03T22:58:48.000Z",
+   "q": "Tesla SpaceX merger"
+  },
+  {
    "title": "Tesla, SpaceX yet to reach agreement on mega merger By Reuters",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSlFMYmtlNUJRUW8xVC1pbUVWd0FfeW15cUhOSXdFNXFHekI1NmFGSmRIa2lVWU5nTEd1NzdoMTR5SXJmNng2bU9EMUVNUUdESDFWN1VBVHZkMUkzenpyMUhIMGJlaGRKOFdDMnEzNHFQQ05jaWUwY0ZsSXRWQTJMb0ZYeUtQUkNWZ2Y4QWFKdmVNU2ktMlRPR091cEZUWHdRRDllbFY2dHhMX3pqODZ0VWdmZC05Zw?oc=5",
    "source": "Investing.com",
@@ -197,17 +232,10 @@
    "q": "Tesla SpaceX merger"
   },
   {
-   "title": "Tesla and SpaceX are 'making progress' on a potential merger, but 'cannot guarantee' agreement will be reached",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObmtTNzJIMk1KUWVFS2NqRndybXNlYWZHX0VuQUxGMU9hTFAzV2dHSjd1bzlQdnRTT3JySFpnUmw2dVE1UkV4dkxUcHpud3hXSllNZzRtLWhFUGNJMC1yUTBqQzBVbmJ4Rzl0eXU1UkVaSVBZTEhYZmQ1eHhraDZKYm5DZ3Q1a3hndkZGX3dEVVlZR3JJQjZGSGNQcll1WGg4RUdaQktnaDJ0eWxo?oc=5",
-   "source": "Business Insider",
-   "date": "2026-12-03T21:28:00.000Z",
-   "q": "Tesla SpaceX merger"
-  },
-  {
-   "title": "Tesla, SpaceX yet to reach agreement on mega merger",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTJfZzZlcHJGa1NPUFNGZWxmTHRrRzhKaUU4bkFJbVpmeGVoTjh3ZmRFSWVzb0VCbXN5VTh6bF9HY3dTWmI4MEx2WlpxV05Vdng2UUlTeTZJbmhVbG5leWRTaXQ1SzNLMTZrd0hzMmZBVUJFY1NCSmppWTJhN0dZMlIxaU95dVEyb0ZlNUJqMjZ2TUFkY1pydHVNRnZDbmVwZ2h4RWFzbzJHNlFV?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-03T21:27:53.000Z",
+   "title": "Tesla Annual Meeting 2026: No Deal Yet, But a Tesla-SpaceX Merger Looks Oh So Close",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94V0ZrT0dVTG5abFJWLWhJZ2R0YWo1S3RJR1BVcFl1RTdPemxxSk1rV0s5Y2dBV0F1YUhsOTQ3LTJjOWJvck1nUEJUd0ZKMG1HNFN4Qmw4T0JuejBoeFY3RWpjVk1CcXpKdU9wM2hiTjlGU09ndnhoZGtuaGg3NE0?oc=5",
+   "source": "Barron's",
+   "date": "2026-12-03T21:48:00.000Z",
    "q": "Tesla SpaceX merger"
   },
   {
@@ -215,20 +243,6 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOblBCWFBUdV9kdHBBTmZTUmdsSXdZQWxFZ3dGTzliN0ZGTVBRX211QWhwbHU4N3NVcnZvMzNyV21KS3BHNkhIcG5iZVhfN0NTSVg0ZGk1VmxDSWpnV2daLWo4VmQxaEhlZDlkRUFOOFhmajVoRGRyUDFjSWxhbGNrVVU1S3lHWDJTS0ZYWHR4WnE3VVFMMTdySTJYd0d5WENwTnI1NTRxcWtKTHNwVEdWWUMzeWE3QQ?oc=5",
    "source": "Yahoo Finance",
    "date": "2026-12-03T21:23:50.000Z",
-   "q": "Tesla SpaceX merger"
-  },
-  {
-   "title": "Tesla Annual Meeting 2026: What to Expect on a SpaceX Merger and TSLA Stock",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94V0ZrT0dVTG5abFJWLWhJZ2R0YWo1S3RJR1BVcFl1RTdPemxxSk1rV0s5Y2dBV0F1YUhsOTQ3LTJjOWJvck1nUEJUd0ZKMG1HNFN4Qmw4T0JuejBoeFY3RWpjVk1CcXpKdU9wM2hiTjlGU09ndnhoZGtuaGg3NE0?oc=5",
-   "source": "Barron's",
-   "date": "2026-12-03T21:12:00.000Z",
-   "q": "Tesla SpaceX merger"
-  },
-  {
-   "title": "Tesla shareholders meet amid SpaceX merger talks",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT1RfaTRCZTZaYl96alUxaDZWTHBGSkdUR2ZuUm13YjA5RWY1dlNGRlEtaXoxZGpNZWthc3FEMEtsRERhYUh1WEdzX2N0enVkMEV5QjBXVUJSY09HTmlSd2ZoUDdjZnN2YkVBWjhuTWFBUW50aUpoYkVkUUVSakxuZGV4M3FaaUVVanhmaFBQVGdGWWxIZ1RVUEpPaHZRQnJvWWc?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-03T20:14:28.000Z",
    "q": "Tesla SpaceX merger"
   },
   {
@@ -253,23 +267,9 @@
    "q": "Tesla SpaceX merger"
   },
   {
-   "title": "Tesla and SpaceX reportedly aim to announce merger by Christmas",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX0lINFNzdFFpQmxKLUFBZnIyV1B2aFFtREdRYTZNMzU5cmY5SFdnMFRsc051cHZ3SjU2dk52Y1hEMjl3TTRUNXBvVDh6d3NFdENwUFNvV2dtTHBjWHI5dGdGV2xMS1BUbVF1R0cwR1Vya01TQlZZM29kNFl0NnlwWE1mMmhXMjVOZmFfTUlwX3VSekxSSnc?oc=5",
-   "source": "Crypto Briefing",
-   "date": "2026-12-03T18:51:54.000Z",
-   "q": "Tesla SpaceX merger"
-  },
-  {
-   "title": "Tesla Stock In Focus As SpaceX Merger Talks Target Christmas",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZlNwbkdBSTR5ME9TLVlxOF9SUG1vMHZtY2R4Uk9GdVZEbU9sVGlnOTBMS08zZlVSbkUydEhKd0Z2MGp1X0pXRUxhN0xPcnBBT2xodGxsQU9zWGRIVDJxd0h5OTZuMzBBeVk0ajdibVFZY3UtN1NKN0IzSFpGZVExZng4V0hTYU1WdWxCZlNiRE5OVmpiT2Nxd1FTbmFuaUQyNnIyOHp6aUVnOFIydmY0RHZObGNTYkZNalZvR0lB?oc=5",
-   "source": "Benzinga",
-   "date": "2026-12-03T18:22:11.000Z",
-   "q": "Tesla SpaceX merger"
-  },
-  {
    "title": "Tesla’s Expensive Stock Means SpaceX Risks Overpaying in Merger",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeDlwVTVpbmtaZ2RTZzYzamtLQmptQ0RwVmZ5YUdCRnpIeW8yRVJYRjl3UmRaS1g0TG4wX2tUVUJHZVlUYndPY1JBZV9YSGVicE1peFBsTHFiRE0wWHYxRWQ1Z0NTLThiSm0yXy1PNlZIdDJ2UWhGUndHeXpEWGFieWxTd2ROM2tGVXJob3JuYWNaYXJqb3M2N09rZGYwM0tDWWpVVHBOalFhYkxlTG50cXhDQVc?oc=5",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "date": "2026-12-03T18:03:47.000Z",
    "q": "Tesla SpaceX merger"
   },
@@ -281,10 +281,17 @@
    "q": "Tesla SpaceX merger"
   },
   {
-   "title": "Tesla-SpaceX merger odds jump to 78% by Christmas",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvZUpsV3BtODhLcU55TUZMbEFvcUZaa2hEV1o1VzZNUTF5blhJWmhabWp3ZzhvNWhsZExIc213c1cwOVQ4cFFzNFFydDRMNkFvUDlaY2JfV3B3VjBmVlEwRVRlaktwdDRhX1BCVzA0WktGYm1zenc?oc=5",
-   "source": "Kalshi News",
-   "date": "2026-12-03T17:55:28.000Z",
+   "title": "Tesla and SpaceX Race to Strike Merger Deal Before Christmas",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOckY4b0w2dGhDR2NjUXV4aDd5WDFxX2tpRlJ5NzlVSzdHall0cTliMTE4ZjRFcFpqV3ZUR0ZtT1ZZM0ZYLVhHeU94bEtWdUthQjFsd1BUR2xMSWxtc1VmWVN0STBYQXhyR1ZnR3dQNGJnRFdoUlp4ei0xRG13cXhOcnZjbS04WEFSUFJWQVZsYVFsaFdKYTdFSEdfOEQ?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-03T17:34:00.000Z",
+   "q": "Tesla SpaceX merger"
+  },
+  {
+   "title": "Tesla shareholders set to meet as SpaceX merger talks loom",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3VFhrM3RpbElRRTkzVndjUGVEcXR3NDkydXkyZUpjaWJRMmtyTXhHUllPMUI0NW96emx3RkI1WmJPdVV6c29uZTY5dnQ1akRZdi1ELWpLeWljT2E0czFtUTJQb253WTFtcFVGRHdJSDVab3c?oc=5",
+   "source": "Merced Sun-Star",
+   "date": "2026-12-03T16:28:14.000Z",
    "q": "Tesla SpaceX merger"
   },
   {
@@ -295,17 +302,17 @@
    "q": "Tesla SpaceX merger"
   },
   {
-   "title": "Committees of SpaceX and Tesla want to finalize merger deal by Christmas",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd0FZYlUtRS0zbzlaRzkzZFN5cVFBTzhiRWZFWE1XN0RmSExLWGRQRF9XajRvNUh4UXMzRkRoaGxzMVVDbkVIR2FqSzBJY3JubXBSNENCZ0Y3UXpBSFdLUlNLRGd2VFZNVjhLd2FaUndTRllUWnlyZnI3MWxZMm9CaWxVZDluZ0lHRlptT1NIZ3NVR0tCcEdYY0ctVWQ3MWx3M2VIMDNwaC1XZlBacUVBaUh0SUJlZw?oc=5",
-   "source": "CNBC",
-   "date": "2026-12-03T16:05:24.000Z",
-   "q": "Tesla SpaceX merger"
-  },
-  {
    "title": "SpaceX Prints $4.4B in Q3 Profit While Rocket Lab Pushes Neutron to 2027—Choose Proven Scale or Challenger Upside",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNVN2YTlERGVtd21WdmRkemQ0M01HX3A2cktuTmR1UTFXbi1DNlcxUGNQMFEzRk4tV2NEbG8tVklzc01HZ0ZReGE3ZmlCcDRKOV83SlJ3aTIwVWlRVy1oODFSeDVtZGdLbk43TjUwUzNDWHdlTzdnaTJWWlhyTXJsd1kxUklTckJOUFE?oc=5",
    "source": "Yahoo Finance",
    "date": "2026-12-03T15:45:32.000Z",
+   "q": "SpaceX SPCX earnings"
+  },
+  {
+   "title": "Space Exploration Technologies Corp. (SPCX) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mRHFBcDFldmxyZHp2LTB2Z0hUM0R6Y0l2akcyU1NjVXN2YW9wYVVTRFUtdnRIM1JTd1llcDVKcFhobkowNUZxNVlYSE1NZ2Z6OUE?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "date": "2026-12-03T15:27:30.000Z",
    "q": "SpaceX SPCX earnings"
   },
   {
@@ -330,13 +337,6 @@
    "q": "SpaceX SPCX earnings"
   },
   {
-   "title": "Tesla shareholder meeting: Will Elon Musk discuss SpaceX merger?",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS01zYTBuQVNuVm1yVlJNM19xaE4wZF9SODB5cFFMMnlaanZxQnZSZElPM2Q5QmZqQzlnSWpTYzZBUy1GQlpOTExid0xid19xLWM5ZUhDU1dheFFGa3dZTnF5TVUtMHRXaGo5WG0zU2RrYWhnd2VuWEktZ2Z5aERfYnFCNEJZM1VDVzBxT1NydS16UXlnQXRoTzRzb002SjhFaEVoNjN1c3RZQlVhN1E?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-03T14:41:32.000Z",
-   "q": "Tesla SpaceX merger"
-  },
-  {
    "title": "If You Invest $1,000 in Tesla Each Month Starting Now, This is What You’d Have in 5 Years",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTm1HdDlqNlAzbVAzbTgzQTdOTDM2YXdIZTRtRFVLb0Q0eFpPV3R5RzROWHhYWF9fSXlaRHdzMHVOUjVvT2xQa3F3M3UwYnNQTm4zOHNkcTZlWGRJdmxLbHk5cFlkRlNMOGFyeTl0LTVzR1FzcEozYTYyZlNXOXNmUFFTbE5UTFhyeDdrRnF6eXZEeFNrWDVBdlZZMGVRZlZWbktaUUtjQ1M1OVlETFFJVXQ4bThyNmN3alJmLTRrRnMtTTl1UnhBWA?oc=5",
    "source": "24/7 Wall St.",
@@ -351,17 +351,17 @@
    "q": "Tesla SpaceX merger"
   },
   {
-   "title": "Tesla-SpaceX merger odds on Kalshi top 75%",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FS2NXc2s1b3JwNnFqUDN4NUdYUmxoM1hOY2V5Y2dvRFltY0J1dkdyMFJHOVBnTF9OVHlUWm9ZcGM4SHp5aEdHZ091di1GX20tSVRpSkNVNWpNUGtfd1NQeUJoYXp5aEd0Y2RRQTgzQ2tFdzN6YUFVRw?oc=5",
-   "source": "Crypto Briefing",
-   "date": "2026-12-03T13:02:25.000Z",
-   "q": "Tesla SpaceX merger"
-  },
-  {
    "title": "Tesla investors eye new details on potential SpaceX merger at AGM",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2p2V0RLZlhNUi1NWDZzOUxHMHV1cjUxWE9DX19YaFZ1OTA3aTFDaEdwT3BERElUX29kWUI5Y0xkSmptYnJsMTZxTU93ZDY1V05Eckx1Y2EwWVlRUG5QWUZiYy1CeEl0VEJFRmx1TF9rVFVEa3JkT3MtS0ljdnVmTC1Yb3RvTG5IaTZCaG1jYkgySE9iWDhiemRsQ0JvTHRuRHExOHRUZXZ6LWlj?oc=5",
    "source": "CNBC",
    "date": "2026-12-03T12:56:21.000Z",
+   "q": "Tesla SpaceX merger"
+  },
+  {
+   "title": "Tesla's Expensive Stock Means SpaceX Risks Overpaying in Merger",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUmdUWjBJQkw1RnUtQWlVbzZyR19pc29UQTA2dzBHSmNUSVdRWU41MUV6V2VtbFU1WUZ3Vktwdy1iNnFZUEJWRExPY2FDd0cyLWpDZG12aFpHVlIwT2xBWFpmRFV4UkFwTjNOR3hxMFlWV212eXBVc3hjLWQ0cDAyNkpCNk9FT3ZyaVNxallkRXNvY0hIdzJzQ2s4T1E5OVRv?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-03T12:18:56.000Z",
    "q": "Tesla SpaceX merger"
   }
  ],
@@ -990,7 +990,7 @@
    {
     "date": "2026-12-03",
     "close": 424.76,
-    "high": 430.49
+    "high": 430.5
    }
   ],
   "SPCX": [
