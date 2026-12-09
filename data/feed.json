@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:11:33.937Z",
+ "updated": "2026-12-09T07:01:03.966Z",
  "earnings": {
   "TSLA": {
    "Q3-2026": {
@@ -10,7 +10,7 @@
    "Q4-2026": {
     "date": "2027-01-27",
     "estimate": false,
-    "src": "Yahoo Finance"
+    "src": "Nasdaq"
    }
   },
   "SPCX": {
@@ -190,6 +190,13 @@
  ],
  "news": [
   {
+   "title": "SPCX Stock $135: SpaceX Trades Its First Unlocked Day",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUXF2QXJvVnhHTWRRZ3VZVW5rWmUtMVlPakNMcXpRaV9Pb0RqMFdad3V3S3Z1TXF2YTJfWDNvcGxSQzk1aFhNQXVwRFh2RnhsQ3NtOS1UWXpvS1c0X3UzOHZITThZMlpwSU1lUDctNTQ3N0czX3E3ZnhqbmFaUXd3SGt0UXNJcDJZcHItNFNCRWIzcENUZklHYTlrZDh1V0FJWDNnMWkxR2l3Sll3UFFlLXpqNHdwT2EwVnZ5VQ?oc=5",
+   "source": "FinanceFeeds",
+   "date": "2026-12-09T06:48:31.000Z",
+   "q": "SpaceX SPCX lock-up"
+  },
+  {
    "title": "SpaceX (SPCX) Stock Forecast & Price Prediction for 2026, 2027, 2028–2030, 2040 and Beyond",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTW96R2JyWUNHYzhBdzliclNjV1Nub2NpWWUzWFMxR1hkbE9vRWc2ekU1LTFELTQyS2FxSjBUeUFnVXRKLVRaUWZpUHBES012WXpfTmkxYTQ4VEhBaUcxV29IYzBnWllOMFg0N2xCSkM5VzdudDBNT2pLeXFST2tsSVFXTDlsRndG?oc=5",
    "source": "LiteFinance",
@@ -285,13 +292,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaTRvOHNzQUp6SzJUMk1VdkVtR1dTSkNoNjM1V2cwNm1UVWEtelBvVFdObHJ2ejlWU0Y2QWtzZThmRU1EUWU1Q0xGVFJhZ2FGa1p0RFN5R1NZZWJIdHoyWXhXOEpieE8zV1JZaDNscjFienFRRFNSN0YtUlZ1QkE4V0RPZzM0UkRieHhUYXNXVjYtZXd1R1EyYmpGanktQUVNeUVrSzE4cmttZlB2SjVEZkh2enI5a0JI?oc=5",
    "source": "Yahoo Finance",
    "date": "2026-12-08T19:58:19.000Z",
-   "q": "Tesla SpaceX merger"
-  },
-  {
-   "title": "Elon Musk Has a Favorite Financial Trick. It Just Failed Him in Spectacular Fashion.",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vVjVZOTJYX0FjSWo0cTBBbFZrMklOUEZ0Zk95Z01vUW9mMkVLcWRCNk8zVnJGeWlPUG5YZmpEa3RrRllZOGo2QnMwMnJPbG80TWloRmdTU09LSjdJRUtRcGkyVjZQZzhyMkgwQm1FdW9vSTVLY1k4N0pFMA?oc=5",
-   "source": "Slate",
-   "date": "2026-12-08T19:48:00.000Z",
    "q": "Tesla SpaceX merger"
   },
   {
