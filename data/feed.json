@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:18:37.020Z",
+ "updated": "2026-12-10T09:42:21.430Z",
  "earnings": {
   "TSLA": {
    "Q3-2026": {
@@ -190,10 +190,24 @@
  ],
  "news": [
   {
+   "title": "SpaceX (SPCX) Rises 2.11% After IPO Lockup Expiry and Halted Tesla Merger Talks",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLUJmLWZaSzI4UlpidmFQWWYxdWFSRm00blZMYjNYRDlyN3RNQWJMX3NWbzhhdHhZWnRfVkFfTVBnbzJ1eVZpZ1JxUVRDU0RtMl8zMFMxeW8xdTZsSUlaT21ub1FtQmlFekVTMXVFUDJkdWliN3JxaVZmdzNSQjJvUEJKWXR1NHMtYURpMWVVamdvcGNNOXVUNU5yZ1ZQS0VnckEwZXZCVFUydktzTnI3anlORW5PUQ?oc=5",
+   "source": "JournalArta",
+   "date": "2026-12-10T05:17:12.000Z",
+   "q": "SpaceX SPCX lock-up"
+  },
+  {
+   "title": "SpaceX Stock (SPCX) Rises 2.1% to $137.98 (Dec 9)",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZVBkYkN6YzdnVG1QeTdvVUVUcEpIXzlkSGtsSTZTdTRzSG5vRG50X1FYcWVaYUN4Zzdsa09Fa25jVC1DOGNxbzItYU9ObkxsbmVza1ZzMGFyYkxGUEMtV2t2dzhodGFiV1h1TlJTWlJPNXVHc0FCWG8zWjA2cDJnQQ?oc=5",
+   "source": "Gotrade",
+   "date": "2026-12-10T03:30:00.000Z",
+   "q": "SpaceX SPCX lock-up"
+  },
+  {
    "title": "Tesla Promised “More Parking Improvements Coming.” FSD 15.0.3 Is Raising the Bar",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOW4wcWdlWEZLWHZ5ZEVubTAzMDlTZFRmTV9pZXRqT2lONE5QWFdaRHpDM2VZZUZqVGUtb3E4Z0FPcHZJY2JwTWVOZ1dzTW9XOGxHU1FtSlItWnNDWklNVlBnU1VpLUdDRER6eWhXTHc4cFZIM3BmNVVfbzFaZ2FONHMzMHpfbGd1TDU1VWpIdDVLMEYzV2ZRdkt4VkxpYkRSM2ExUDQwZVF0TjVQWHN5Q0ljakZRLWtrQWRTSEtnN3dmeHQxMTd1NFRKNjFld2J2RnhRTkdGNmV0ejBI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ0lVTGREMlNuRUw4VUdNaFZETHlZakNMalFnQkpnVi10VE9jOWdWamNkbmlib3AwWC1GaXNNbGQzbWlZNHBzeHFIbEppVnYyRkd0a3ViQ1dNWWR4ODlVbmRHajZabFppb3pIWTN0M3QzcHloYWpzMjVSZERTZ21WRmtORU1pMmdsUEduc1AzSG9HM1ozWGh4X1BEYXU2eExkS3VLZjVn?oc=5",
    "source": "TIKR.com",
-   "date": "2026-12-09T23:47:48.000Z",
+   "date": "2026-12-10T01:04:59.000Z",
    "q": "Tesla TSLA earnings"
   },
   {
@@ -211,13 +225,6 @@
    "q": "Tesla TSLA earnings"
   },
   {
-   "title": "Opinion: “Tesla FSD Is Now Superhuman,” and People Don’t Appreciate It Yet, per a Sequoia Partner",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVVdzRlQxbUp6dDJiekZoRmptLWhDSnlXREt4dzAySmtUMmQzcS04ME0xaEhoa0FrMlRsbldFOXNvc04zb3RFaklMVjRNSXBKWlpfM25ON1RhLXVBczQ2OHNWSm1YWmIycVBhZVF6SFZUS3MyMDZnWC1KcHZaSW45RFM0U2Q3MlBka2tsc0d3M0dpLUdoZXJtdG80UndRd2hGNDlXZ0Vka25Za1JNRkF6MlVzUVJCR3gteFNBTXppMWdSWDBpV1dwNXh3?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-09T21:22:30.000Z",
-   "q": "Tesla TSLA earnings"
-  },
-  {
    "title": "SpaceX (SPCX) Pushes Starlink Mobile And LNG Buildout Into New Territory",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNLWZFRGczVTJhWThLWF9WQm1KbFdzVE5icWN0aF9MRkFoWVVVdzgtbTN2QmpUM2ZjOTZOam9HLURwekNGMlZQTWZZbnVlREhtcml5M09nQ1Vpb0NLS19pMzZsNDJHN1ViLXhjSTVtNXlOZUVxNTZXYlduc1ZfXzE4bl9mZHRuRHp3cmpyMzNtVms3NnJKaEhqQkZsMHdJbktFX2lhREQxSWZDTnJCdndrNFlqcGVmYjlzQ3poeWpKTWZ1cERKREVqdUl2Y2ZQREdsbXlyX1FiOVNja1E4MW5KdkxR0gHnAUFVX3lxTE5GbDZOdXFiR21GTVc4eWhrT3MwX2JTbXlwMWJpTzBSZXN3WTNEYmtuTm5oSG9BZHEyMHNDSmQxZ2V0U2JuMjVkQXJsUDF5eEJBeEJ5Q182ZzFMR2NzMTRkVmtrUnUzWVdtS2ZtT056MVJnZEhCU2dNbERGU0YwZ0kyN2tTVnM4NkJxZkRieDF3Qzd5eGJnLUItbzZaTjA3ektIVUdzRFpsUF94NFlyZlB4RUYwTld3YWpTTktmNnNJZVQtdlBmMXhhYkhuQzFuWVFjMzk0bEFzUm5YSzFPT0lkMUNVRE9SWQ?oc=5",
    "source": "Simply Wall St",
@@ -230,6 +237,13 @@
    "source": "TIKR.com",
    "date": "2026-12-09T19:53:57.000Z",
    "q": "SpaceX SPCX lock-up"
+  },
+  {
+   "title": "Opinion: “Tesla FSD Is Now Superhuman,” and People Don’t Appreciate It Yet, per a Sequoia Partner",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWVhLa1czT0JkazVqQmFvSVFwNXc3dFp0Z3k3RGgwSS1zS1lqMzVndXl4MTRYRWY2MmZSVXNUQnFwQ2JSdkRQUUpoY0xzNy11eVh5RzdWUmtET09hOEhzQ2hjZEgzeDY1Snk3ZEJtTW81T2Z1ZUJXWHE0ZndQeHdiNncwR292ZmdPbl9hUVRtNXN6RDR4cXRVcVh0SHMtVDRjcnhrQ1JHUUZrV0xyeE5NTWRTN0UteVFt?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-09T19:26:03.000Z",
+   "q": "Tesla TSLA earnings"
   },
   {
    "title": "Tesla “Should Be Down 60 to 80 Percent,” Warns Scott Galloway. Without SpaceX, Here’s What the Car Business Is Worth",
@@ -279,13 +293,6 @@
    "source": "Yahoo Finance",
    "date": "2026-12-09T15:09:30.000Z",
    "q": "Tesla TSLA earnings"
-  },
-  {
-   "title": "The Tesla-SpaceX Merger Is Put on Ice",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVVVvSl9EN2Rzemk5QWp0YWhxRV9GUndySTBEaWNWRTFlY3JwMUVUMlAwZlo1LUxNRmVFWVgyenhEdVUteU9BdDZCa1RwQkhlWUktNFpKcDRNVlZLQ2hLN2szSEhLc1ZWN0VnRU1TVXp0VldXN0VJMGgtbV92c3dOOQ?oc=5",
-   "source": "WSJ",
-   "date": "2026-12-09T15:01:42.000Z",
-   "q": "Tesla SpaceX merger"
   },
   {
    "title": "Without A SpaceX Merger, Tesla Faces Pressure From 'Immense Future Cash Burn'",
@@ -356,13 +363,6 @@
    "source": "TradingView",
    "date": "2026-12-09T08:00:00.000Z",
    "q": "SpaceX SPCX lock-up"
-  },
-  {
-   "title": "Musk Predicts AI Singularity and Universal Epic Income - Tesla (TSLA)",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSm5KMWVKRmdQQXc4amtka2h4dmZhRGFqcG5nV2ZIeWd4ZEE3NlhsdTBOb2o3SjJyZ256eWltQmc3OXBKeVBKUWtwS1QtWk0yVE42T2dpVjR1Z0JtR2V5T2JOYi1mN05WWEgyNVpmYjFoM2h6ZDhSZ2NDOU1mR2huUnNYR3FZM0IycnUzeVNBckhxOUJYUExYYm9TVGh5QkVjYmxrUjZzdw?oc=5",
-   "source": "GuruFocus",
-   "date": "2026-12-09T04:25:15.000Z",
-   "q": "Tesla TSLA earnings"
   }
  ],
  "prices": {
