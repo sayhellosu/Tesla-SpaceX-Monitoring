@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:25:19.306Z",
+ "updated": "2026-12-12T15:44:50.245Z",
  "earnings": {
   "TSLA": {
    "Q3-2026": {
@@ -190,10 +190,17 @@
  ],
  "news": [
   {
+   "title": "Why the SpaceX-Tesla merger fell apart",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUDZleGgtX3daTjR4NFdLME5pbWU2LVhZMmRsdXZ2c19Scm1qQWRUUnhHRzBmeld0SnJEUV9hd1N2X3BlZnZyRS1zb1V6a0thU0J5SjBubV96R3RLWWhEQUxKOVljWF9WVFBCMFozMEJFQkZYTnlicXQyb3ItSHVaQ0htaURnQQ?oc=5",
+   "source": "The Verge",
+   "date": "2026-12-12T15:00:00.000Z",
+   "q": "Tesla SpaceX merger"
+  },
+  {
    "title": "Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNdmpQLUlJSm00UWpMQUEyT1l5TnNzcEJ0MU4xVzJXbThQcjJWWVk3T0ZSV0o4TG1kSlFYZmtkRUlSWXRnSDZ0M2x3R1VIOW9WTUhhczZzYk96Mzg1aUFEc2pBbEZjV0FZTnR2M3NNN1RrTGl0a3BiRkZNUU5halBVRGxodVRqUnR5end0Vk5idWpWWUZMLWlBRHlkTlhFd3hvUzhSbkxUdktoMGpISVRnR0RsUGRzWnJaRlVYZVprUnlaSEdYcGtqOXBKUkVnSWhDMV9admZQWGNfY2ZSeWNET0Npb29wVVd1Wm1icnRlb251c2Y3bGxuODllaDh0dy1CZXNtc19vbTg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdEdBZEIzRFJGWFlOOF85dGlGaS1NcnI0U2k3UWdQN0F6d2N0NG1tVmowdDN1a3JGVFZzU3c4RGxGME9TRi1YWEhPWnlsU3hITk5wNmx1OUQ1Rl8wYzlSdkxrUHNTMll0cVZIVVhDRzJ5NXVDS01WalhmUW1nTWlOSlJvSDRCZ0VjX3F4UkU2am1pU3pGSjRSbkN1R1ZqLWtORTJDOW9JQUFnd1pjOFBfejdDUGFwclBZUXFmYW5LcE5JZ3VuUENxMXdLRlhoaF81bHVycjV0bVFYbW9VQi04V1ROMA?oc=5",
    "source": "TIKR.com",
-   "date": "2026-12-12T11:02:24.000Z",
+   "date": "2026-12-12T11:37:30.000Z",
    "q": "Tesla TSLA earnings"
   },
   {
@@ -302,13 +309,6 @@
    "q": "SpaceX SPCX earnings"
   },
   {
-   "title": "Musk Says Tesla Is Worth “1,000 Times” Its IPO Value. With the SpaceX Deal Dead, Here’s What It Must Earn",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbFVtbExWWjZyT3kxdTV1MEdCbE1zS2VJRUQ5Z2NpSmxFM2ZSSGZObnYtT0Vza0R1WGJnYnlpR21DaGNhZUxyRjluRHFuQzVmRlpoV3RSTjlLWTQ0Y2pUcnBsLWlyejQ5WnNHd2hrRkRvYlJGd1lkaGt0X0gxV0ZCaUtkUEtBNHcwakxsc0E3R1lGZEx1N24tMXQya2xaVEJZendNMF80Qm5sbzJJbjk2ZEFQUExpRTFZbnAwMEI1YzdkdTBQ?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-11T04:18:14.000Z",
-   "q": "Tesla TSLA earnings"
-  },
-  {
    "title": "SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRTY5WUE5dGNRYm9rVFNtbVE5QmR1V0NSSUE1eFNudTZsOElscktMQklrZkhwaWtqZHBLV2NsUGhiakxzSVJrQ2ZUeVh1aVBnaENWMjJ5QTUzM2VSUGpheDB4MjhtY19SWmIyWHB3a0Q3VzROaThOWGg3c3BFdk9KSEtBTzQtWVEwUHVWUWtVVE9vOUl1V0tKNDI3a0xXWUNrU0ptVEd4dkI0bTNOLXdaVVRLQjZDY05vU1l0aWgxWVJ5d0x5YVo0RDBHV1FEZkx2d09Cc0JMamNCZUFQNHc?oc=5",
    "source": "Stocktwits",
@@ -323,18 +323,18 @@
    "q": "Tesla SpaceX merger"
   },
   {
-   "title": "Tesla Stock Dropped After the SpaceX Merger Was Called Off. It's Still Overvalued.",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcnhzd0Q1VTRUSUMxUEFFWjJERFVFczBtQ1RMOEw4eENJTG9IRmVhckZ6Q3dvTUNCaEphaXBZQ2RKcnBzRmJDVmNGVExkX3J6Skd4RExHdFBacnYzYzlpaW92Q0M1Ti11SndKYjl4bWdER09zS0wzUlpEVm5weS1XZjdsVXBuNUpRVTg0dU90SV85WnNoMVVyMHlwQlRRX0U?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-11T03:20:00.000Z",
-   "q": "Tesla SpaceX merger"
-  },
-  {
    "title": "TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks",
    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNbE91M0dzWXlFOHhXT1pZLTNnOWI0NE41NW14dFJpcXdrNmhoMzBCbFlZd2pFajlhcV9YNUIweUVGVzNidThObmducjU0TlN2Sk1INlA1MjhremVIUmMxM2JNSFJ1QXRoYkRDQzBTSFZ6Nm1weGptczduak84YVFOQzJkNTBybGNES2U1MkN6eVE5WEVxSUQ1LVZfbFJrRkZTYTk5TGtSSTF0X2Y0VC1qeUxRVG1fUDVCeEpHeVZkZ2tFR0tDVlZTRG5aVncwZnZsa25sNEstMTdwZXZBQnlZbUhvSktaOGhzNm04LUV6NC05MEpRWjR3YkFKN0ljMVFLaWhnc2Y4b09QSzVyY3dINmpLSGFjTTRVTjkw?oc=5",
    "source": "TradingView",
    "date": "2026-12-11T02:47:04.000Z",
    "q": "SpaceX SPCX earnings"
+  },
+  {
+   "title": "Musk Says Tesla Is Worth “1,000 Times” Its IPO Value. With the SpaceX Deal Dead, Here’s What It Must Earn",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVC1MYm9FdXdTLTAzQzhITG85NDZYaUQ3ejl0VlV2UjVvZzdEbEZYaGNQNnpaVFJsLXFGa1l0WU1UcDVnbTNYNVo5VWMzelNTb3ZUT1V5dmFiQTlzaW4tSjVFcGxFeUlPWmRnREhUbE05cmNkS3dIaDVVcTdQRU9vNUdzS25CZE15LUJkWmNvb0hiY1hvak16N1BTa20wWnYtbF9tWFlBZEsyODUzSWRnOVpRZjVwckxRR2JXZ25XdkZCTkE?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-11T02:22:52.000Z",
+   "q": "Tesla TSLA earnings"
   },
   {
    "title": "SpaceX's AI Revenue Surges 830% as Anthropic Commits Up to $120 Billion",
