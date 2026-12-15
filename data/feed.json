@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:45:43.488Z",
+ "updated": "2026-12-15T16:10:42.546Z",
  "earnings": {
   "TSLA": {
    "Q3-2026": {
@@ -288,6 +288,13 @@
    "q": "Tesla SpaceX merger"
   },
   {
+   "title": "SpaceX AI Revenue Growth and Infrastructure Investment",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSzk4d3hzWWtWWDdxOVBUbDdkTFdfMVpnekctVHk1UFdGOUZBbDJPcFlBeTZkMXI5aVE2eWFyc1lsSW5qY1B1c29Lc1dubkVRdHNXcDBMV2tkcmRseUFtMkJfLVIya3FaRVFENTd4X3djRE1QaU5EOFJQbkZMNlAtOGtBWkd1RVZhQi1EWXNFMVRpNWFCVFhMUWo0eklnMG5aX2wyeXRuVmtKV25qNUJZbXFHNXg?oc=5",
+   "source": "Kalkine India",
+   "date": "2026-12-14T13:16:00.000Z",
+   "q": "SpaceX SPCX earnings"
+  },
+  {
    "title": "Tesla Stock Is Below $350 as Elon Musk Makes a Big New Robotaxi Claim About AI4 Cars",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMVpUVG1sZWU2WmhVbUl2TVNNSHFjUzV1ZTVtalRIX2d5SzE2TTZ1eDdhQWpSeEduekJMTWV3RExsQUxPOVlBQ0NpS0ZWRlk4aHBCNEZDZy05d184NjFfNDRHTkNMWWZJQ0NHRjZoSXJNNkgwVG5od2tnUUxfY3UzVm9JOVliQ04weEtMRUxUMTQ5R2pNYXQxMU5BVWRUX1NVbkJ6WDQwcXNEQjlfcGRLVlZHZVlDRldUT2V5MUlfcVNlRFRjRGc?oc=5",
    "source": "24/7 Wall St.",
@@ -342,13 +349,6 @@
    "source": "TIKR.com",
    "date": "2026-12-13T09:58:42.000Z",
    "q": "Tesla TSLA earnings"
-  },
-  {
-   "title": "Space Exploration Technologies Corp. (SPCX) stock price, news, quote and history",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FdjlSV3JDNDQyZmFXMkxBdjZ5WW8yY25sa09pb3lpeXAzVGxwcHdMSWpjZzJQRkpMUjY0NmdKWVBjYjBfZU01enNaRmI3ZG5PNlE?oc=5",
-   "source": "Yahoo Finance UK",
-   "date": "2026-12-13T08:50:59.000Z",
-   "q": "SpaceX SPCX earnings"
   },
   {
    "title": "Tesla stock outlook in 2027: How to trade TSLA on Bybit",
@@ -1029,7 +1029,7 @@
    },
    {
     "date": "2026-12-15",
-    "close": 369.89,
+    "close": 369.5,
     "high": 379.02
    }
   ],
@@ -1676,7 +1676,7 @@
    },
    {
     "date": "2026-12-15",
-    "close": 148.37,
+    "close": 148.26,
     "high": 149.8
    }
   ]
