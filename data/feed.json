@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:15:43.498Z",
+ "updated": "2026-12-16T12:38:33.985Z",
  "earnings": {
   "TSLA": {
    "Q3-2026": {
@@ -190,6 +190,13 @@
  ],
  "news": [
   {
+   "title": "SPCX Stock: SpaceX Eyes $540B AI Revenue Opportunity by 2030",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcnJHakRRZHJ1Y3Zfc0RrWmxqVFBFQjZmdU53cWNpWW8xRDd5ZFBYYlRfSHYtZ0l4dXB3TDdNeEJMTTFmaTdzYUhsek9qVXVMRE1PbW13c19HVzdDTUpMTW5IZW1iTklZUTExYnFRTUNFWWpCWnV0TloxMjdILUJlZldNY0NGdmYzb3A2NUFObmhaVjFTN29LRVlXcWxCX3PSAaQBQVVfeXFMUENRbEFnLUtWenFCckJvOGdGZU5tOG51dHNjbVRQOTNhOEYwZXBtcE00aXBJWm5ySGtWcjV1YTVMaEVCeWdaQXA1RmNVbEhrdTd0U2JTc2w4QWVZZFBOU1cxOHNNZ1owVDh2bUliWUp6LUw3aXo0ZzhOY2JiLWxrRFZwM1oxTXB4SHZkUE1mNGVXNkd6U2RsOEJzZ0Z6Q1B0d3VaQzc?oc=5",
+   "source": "Coinpedia",
+   "date": "2026-12-16T12:03:24.000Z",
+   "q": "SpaceX SPCX earnings"
+  },
+  {
    "title": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQkJvTVVDSW5kU0pEUVZ2SVhhS0xRd3FLcTRIc1VQNWlaNXdtTGV3blhWVlRSV3FLckFENUpxUVlveXpERHZnZEExMzZWZnZUbk1aTl9SUEVRT0t5ckZxNXRuQ2EzMVl0YTRDbnVmYmwxRkFFWnV2UkdxV0FhamdBWHhMYXFNWWRIU2hibzdOa2NpcmtCb1Iw?oc=5",
    "source": "Yahoo Finance",
@@ -209,6 +216,13 @@
    "source": "Yahoo Finance",
    "date": "2026-12-15T21:45:04.000Z",
    "q": "Tesla TSLA earnings"
+  },
+  {
+   "title": "Starlink “Should Be Valued Like Any Other Telecom Company,” Says Nilay Patel. SpaceX’s Multiple Says Otherwise",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVl9SYmV4OVVHa1hXTTVOb1NnTHlKVnBWVEdWcnZaVWY0RGRsMlpsTTZHa1kzajhlNnk4ajZCNTBVTVF0eU1Kb1BqUVpUbDlyYVdObWw3NWRHT2d2X0QyQVZfTjB3dTRteExfaTN1Z3E4TTBoMms3dUNGZk9lVGlYeDFTS2hsNWtuNnRHcE9xeVk3cEQ1N2tWZVd2U3NMODB0bzRiTUYwcHZueG5DTlBPVHUzN2xsVkowekVfbzk3NTRKMkZRME5aQ2JVNA?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-15T21:00:52.000Z",
+   "q": "SpaceX SPCX earnings"
   },
   {
    "title": "Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?",
@@ -237,6 +251,13 @@
    "source": "Pluang",
    "date": "2026-12-15T18:43:40.000Z",
    "q": "SpaceX SPCX earnings"
+  },
+  {
+   "title": "Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Market Cap Gap”",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYWVNcnp1dS1zRW0yaFZjbHRzb2d6Ry0tNW51VktEMFpkUzJfZF90cEZDWmJRZmtZU0xVcXVzbnR4cmpPT3dPbmdiMXpqTTVXcHUtMmY5amRRYnR1SlAtb3JINGJNV3RjSXJnMnZPel9mX0MwRE1GTC1zZ0ZyblM3SWgtQTZzY3BoM1RCZHRva2FBVzNwbzFLMXJUVmhqWWQ5SURVSjdETDhNU2hlOGlRMG0xRQ?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-15T18:32:50.000Z",
+   "q": "Tesla TSLA earnings"
   },
   {
    "title": "Anthropic Will Pay SpaceX “as Much as $3.1 Billion a Month.” That Makes It SpaceX’s Biggest AI Risk",
@@ -272,13 +293,6 @@
    "source": "24/7 Wall St.",
    "date": "2026-12-15T14:33:00.000Z",
    "q": "SpaceX SPCX lock-up"
-  },
-  {
-   "title": "Starlink “Should Be Valued Like Any Other Telecom Company,” Says Nilay Patel. SpaceX’s Multiple Says Otherwise",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSHVvbGRONmFNdm9FY1dlUS0yTG5TemxrRzNQZ0JjUnNiSUNRcjZTZGRoUHFxT0RLczdfbU5xcUVwNXoyN3lTNE1EaTlES0Y1NUEtSzNxajFTbDAzblJZcW5UeDVXeGlXMGFyMU9YU19lQkdhZVZ1Nl9tSlk4R25DejlfeVFqYlVHdl9VZEZ0LVpPRlZqa0h2bkxlN2hFV1hWZ1lQVDM2eC1oYzljZENqRXRUX1BDZXNfRTRFN2Myd3BDcHp1V0JKalA5NEU?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-15T14:31:27.000Z",
-   "q": "SpaceX SPCX earnings"
   },
   {
    "title": "SpaceX: Thinking Of Getting Tesla On The Cheap Is Insane (NASDAQ:SPCX)",
@@ -349,20 +363,6 @@
    "source": "shattered.io",
    "date": "2026-12-15T00:31:33.000Z",
    "q": "Tesla TSLA earnings"
-  },
-  {
-   "title": "SpaceX Stock Rises 1.73% as Shares Recover After Tesla Merger Talks End",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYnlIUHVXaXpTUGFOQ2tKT2tKMWZ2NnhIYlA4akhDRGxiam9TdG1wYjBwS056ODdyeVEyUTRDaU9TNlE1SzVZMHVTX0N0UHhqNElldEczRC05NFhlX0g4RW1oajlhY1E0RnYtUGhRNTEtaWJ1UXZhWFBySWJOMktja3FfM2VnMGdBLUtIZjZROFg4UnpPMGNpc3FyUzNTSUQtLXI4azJ6LVpsSTNQMHc?oc=5",
-   "source": "JournalArta",
-   "date": "2026-12-14T22:34:54.000Z",
-   "q": "SpaceX SPCX lock-up"
-  },
-  {
-   "title": "Musk: Grok Bot Is the “Fastest Growth of a Product” He’s Ever Seen. Can SpaceX Make It Pay?",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc1RXd3JLUlB1MERWWWp0b0JMQ1ozbzE3d3NGT20tTlROb3FRNG94M3kzU2xBUWNkSkREaG92RV9qa2lLS3MxdFZIMWdfYlNxMFg5cUtreHQ4aG9KQ0MxNkFuX2dWMGhPS0RZbnhWWkxSSzRmQ2xhVFJBbjJxbjhOQi00TkJXb1dIbjl4YVZHYjM4bWRyQnJ2aVc1dlotd1JTcEZSVkRrWUpaR2twNWRHUQ?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-14T21:17:49.000Z",
-   "q": "SpaceX SPCX earnings"
   }
  ],
  "prices": {
