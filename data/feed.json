@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:37:59.154Z",
+ "updated": "2026-12-16T09:56:07.340Z",
  "earnings": {
   "TSLA": {
    "Q3-2026": {
@@ -190,24 +190,10 @@
  ],
  "news": [
   {
-   "title": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQkJvTVVDSW5kU0pEUVZ2SVhhS0xRd3FLcTRIc1VQNWlaNXdtTGV3blhWVlRSV3FLckFENUpxUVlveXpERHZnZEExMzZWZnZUbk1aTl9SUEVRT0t5ckZxNXRuQ2EzMVl0YTRDbnVmYmwxRkFFWnV2UkdxV0FhamdBWHhMYXFNWWRIU2hibzdOa2NpcmtCb1Iw?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-16T01:11:00.000Z",
-   "q": "Tesla SpaceX merger"
-  },
-  {
    "title": "Tesla Promised “More Parking Improvements Coming.” FSD 15.0.3 Is Raising the Bar",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ0lVTGREMlNuRUw4VUdNaFZETHlZakNMalFnQkpnVi10VE9jOWdWamNkbmlib3AwWC1GaXNNbGQzbWlZNHBzeHFIbEppVnYyRkd0a3ViQ1dNWWR4ODlVbmRHajZabFppb3pIWTN0M3QzcHloYWpzMjVSZERTZ21WRmtORU1pMmdsUEduc1AzSG9HM1ozWGh4X1BEYXU2eExkS3VLZjVn?oc=5",
    "source": "TIKR.com",
    "date": "2026-12-15T23:48:49.000Z",
-   "q": "Tesla TSLA earnings"
-  },
-  {
-   "title": "Tesla Stock Price Forecast: Rebounds to $380 Ahead of Q3 Earnings, $400 Becomes Key Resistance",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVlB1M3NvQzFtMEJtOXpwb3dqdmdwSExHLV92QklFOVRTZjZOY2NSS0c1M1FrRjJIRlYxRVludUw4a2NIdWJESnQwYm1kS1YtTFEwT3RNeHo0aVlQOU5aY2kyWEIyUy1HMm9EM292WU53WUJ3eDc4ZHFtSF9UUGVMRHRCZzl5bDhtVWgtc3RnQXlmcnR0RzNoWi00akVaMGh2c25fWDF5ekZvODE3Y1lwc3hLV3hXbTdjaTRvMmV2Nkc5OTdLOU9zaklMcWE?oc=5",
-   "source": "TradingKey",
-   "date": "2026-12-15T23:17:20.000Z",
    "q": "Tesla TSLA earnings"
   },
   {
@@ -216,13 +202,6 @@
    "source": "Yahoo Finance",
    "date": "2026-12-15T21:45:04.000Z",
    "q": "Tesla TSLA earnings"
-  },
-  {
-   "title": "Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOGxYdFcxbnk1SmViaXRuUUhSMzFRczFNdEtHaTEtdXNsOGJlQ09oYm9TLTZZREpUaVNIZU5pam94akw4TGIwWFBCTkNyR0ZnR3d3aTBJZnNtR3VrTmgzR0RYeUtGZU1FOTJxQm5VNE1hVmpCb2UwN1g2S29mMGxmeDRieXJHOUpHOVp6UGdkTDdvbE4xUHI1Nlk3bzJtVE9wdFE?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-15T20:55:01.000Z",
-   "q": "Tesla SpaceX merger"
   },
   {
    "title": "Key Information You Need to Know About SpaceX Stock Lockup Expiry",
@@ -267,6 +246,13 @@
    "q": "Tesla TSLA earnings"
   },
   {
+   "title": "Musk Says Every AI4 Tesla Is “Capable of Being a Robotaxi.” So What’s Cybercab For?",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYUkzZGU5eDdXUjVYTjlYamd0eU1HX2lVaWVtZTI5eDNnWWZlb0tDV3ZmcFJidFVEamc2dllaVmN5TDBBS1lPVUFmNW91UlFjSHRGdTBpOWlycjdwWmFJejJqSE05ekZQM3RPdnpCTnlGU1IwVmZ5bmgza1BOdDRBYWZyTmQ1cnoyOGNScFdJeGdNSEFJYkV1LUJYaVVyd0c5eHRBTlNRaw?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-15T14:35:42.000Z",
+   "q": "Tesla TSLA earnings"
+  },
+  {
    "title": "2 Million Kids Just Got SpaceX Stock in Their Trump Accounts",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORVdlb0hmeldvUFNlX2s4eUJlT05UbWR0VkptZGlTSGxkN3pockZUR0Y3VXJMTnVuOVVMZzBVOGFqb1B4bk8tcnpMSW8xa3ZuOS12UF9qTy1IbkNGMUZkOGlZcXBpSktSY2pSeEdnUUlLWFhjOXJpbU93MEVVZFg2a3lrMW1OYjRrR0VJbldfX3FvTmREVHU5T3ZySHBXS0VjdGFoYk92RQ?oc=5",
    "source": "24/7 Wall St.",
@@ -286,13 +272,6 @@
    "source": "Seeking Alpha",
    "date": "2026-12-15T13:41:03.000Z",
    "q": "SpaceX SPCX earnings"
-  },
-  {
-   "title": "Musk Says Every AI4 Tesla Is “Capable of Being a Robotaxi.” So What’s Cybercab For?",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONTJMQjVHVkdEZDE4bF9nN3B2QUU5cG1DSzhUenBfLXZXczM5WWtkVUw5eE9vcHR0elpLdGpoLTdiMzJ2c2hwbGtDTlNKXy1TcEk4TUxoSmI0Z1VnMG5ZMlRPNjZwRV9wOVYzUnFPVGhtd0F0bndiWGVGZlBBNy1BdFRmaFNEWWJUOW80bDVSSlI0cmxkV2l1M3ZsV2FNZUQtMl9MeGw4RmE?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-15T13:13:46.000Z",
-   "q": "Tesla TSLA earnings"
   },
   {
    "title": "Buy SpaceX (SPCX) Now Or Wait For The Sales?",
@@ -337,13 +316,6 @@
    "q": "SpaceX SPCX earnings"
   },
   {
-   "title": "Tesla Erases 10% Merger Gain as SpaceX Recovers Losses",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUFhTajdtY0Y0aUlhVl8yekdSQ3RYMVY3TmFSNG1HeGFVM25SYW5ySGd6SWJveE5iRXV2WkZwNWxfdjNMUGFPaE40cjlZQk5HUDVlLTFwNUxXRzhWWU1IbUhqeXNDQ21JNS1lUGk4S2NBODZaUmFtZU03cXJMcWQ2T0c5RXFEZUMtUG5XTWtMZVU?oc=5",
-   "source": "shattered.io",
-   "date": "2026-12-15T03:01:45.000Z",
-   "q": "Tesla SpaceX merger"
-  },
-  {
    "title": "Musk: “Tesla Makes Great Cars.” 86% of Owners Agree. So Why Are Its Revenues Flat?",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzcwOTY4VU5MOVFQZk1VTFZWVlFRbzdFRHNScTItUHlwUlhoeEF6UWhEZW9ocDFXZnNjcUhvaXVYcHJ1eXRZbzhSbmZfVEpzUmdOWlN4bkw5dnBMb3cyM3Z5RnE5bG5NYlZzV0pDT2Q2M2dMU3N0cjFac1RRdmp5TTFUT2d2VkdQOWxFWFJwcC1PY1JfNko3b2N4Qk9pLWljcmtn?oc=5",
    "source": "TIKR.com",
@@ -363,6 +335,34 @@
    "source": "JournalArta",
    "date": "2026-12-14T22:34:54.000Z",
    "q": "SpaceX SPCX lock-up"
+  },
+  {
+   "title": "Musk: Grok Bot Is the “Fastest Growth of a Product” He’s Ever Seen. Can SpaceX Make It Pay?",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc1RXd3JLUlB1MERWWWp0b0JMQ1ozbzE3d3NGT20tTlROb3FRNG94M3kzU2xBUWNkSkREaG92RV9qa2lLS3MxdFZIMWdfYlNxMFg5cUtreHQ4aG9KQ0MxNkFuX2dWMGhPS0RZbnhWWkxSSzRmQ2xhVFJBbjJxbjhOQi00TkJXb1dIbjl4YVZHYjM4bWRyQnJ2aVc1dlotd1JTcEZSVkRrWUpaR2twNWRHUQ?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-14T21:17:49.000Z",
+   "q": "SpaceX SPCX earnings"
+  },
+  {
+   "title": "SpaceX Shows Relative Strength as Lockup Pressure Subsides",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYVZjZ0pIR0EzQnBHZUxaS2s3YTlyRUhad2FLVmk1elluWjY5d1JzV3lucUNGQmJnTGFUeXBEOGM5cDlNeEtxTlVsVWtIWTB4bFJYbzcxbXFNaVZ3aDNOUTdqMFQtY0FzOGNKX2RyWFhDMkdWMERsbkJoS3hla0Vqanp1cjNjT1M5X1RvSy1YMnc3bzg0M0YtUS04TGRqQ2pY?oc=5",
+   "source": "Zacks Investment Research",
+   "date": "2026-12-14T15:51:28.000Z",
+   "q": "SpaceX SPCX lock-up"
+  },
+  {
+   "title": "SpaceX Stock Climbs Back Above IPO Price After Tesla Merger Collapse And $100 Billion Lock-Up Expiry Shock",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYmFxb19vZEVZZTFoSUhkaXBraHc0bFhpWHI2eGIwYTRSOFk3cko2TFZOU3dUZkEyMGY0V3BHUmJkTjJpSS1WSVpfZ3UxYzJyRkRWc1htcDNFSm5TSjgzY2duRGhQZ0hSRzR6SldNbFN2dTExOEVnTlFKLWxrUWNhajJuU0xlTUptT1E?oc=5",
+   "source": "International Business Times Australia",
+   "date": "2026-12-14T15:16:33.000Z",
+   "q": "SpaceX SPCX lock-up"
+  },
+  {
+   "title": "Tesla Trades at About 200 Times Earnings and Just Lost Its Takeover Premium. Here's the Price at Which I'd Finally Buy.",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYWNCQ2JTMEZzSElpMGNsRDFialhaSGpBSXoxVUl2VUhka0VVMUhfSG1pTVphODBmYlRUSV9DOXc0V0pzTjRsOTQwQkQxVHZHRUExbl9RVDFHYmRZbURyOEZfNFpMV2w3c3Nfb1dTY2lXSlFySGxxVTBxbmFBbDJpTF9KVGRnNU5OMmg3TkF0ZGwyQjBMbTdyanlIdXk0eEpRYV9fTTdMbU8wanNSTk1IaVpxeGd5a1cxNWt4aTBtemR0ZzV4a3FDVVNCWFFnTTUzcnVmRHNUSnZWRW8xTi0tcVNfbDIwNVpUd3UxU056Z2t3QQ?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-14T15:15:02.000Z",
+   "q": "Tesla TSLA earnings"
   }
  ],
  "prices": {
