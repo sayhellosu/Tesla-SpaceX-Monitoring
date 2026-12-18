@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:39:30.674Z",
+ "updated": "2026-12-18T02:36:58.290Z",
  "earnings": {
   "TSLA": {
    "Q3-2026": {
@@ -267,13 +267,6 @@
    "q": "SpaceX SPCX earnings"
   },
   {
-   "title": "Jim Cramer Says ‘Get Out Of Nvidia, Get Out Of Micron’ — Picks Elon Musk’s SpaceX As Stock To Own For The Next 10 Years",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOT3l3MWlwWFpGdkxiNEtqcEo0TEswOENxaVRhdHo4SXZlOThaUFZaS0F1Y01LY21HZ012MnBoeUZXbXlTc0VmakJiWUVfeVAxb1pvaFNzUnN4Y2JBLUlUMmIwSEV1dEVpX2xuMFpSTjhEb2FVa3RkemZnYlctUTUzYTY3anBpVUJVSG5YUDcxZUxtOUx1QmQ5QzI1enJ5N1U4LS1Za1Q2SWtTOVdmNUR3dDdISWxNemtyVXFHMmxhRzk5Z3NuT2JlTTJlaDF2UWxTcDRZNW01a2cxdm5iVjdOYUdQMFNhN29yZHVLOEVaRl9nSkIyVTByZUxwRGozLWdhbmN5cg?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-17T07:25:16.000Z",
-   "q": "SpaceX SPCX earnings"
-  },
-  {
    "title": "SpaceX Stock: Goldman Sachs Waives Rule for Musk’s Share Distribution",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSERpU2t1aUZ3M0o3RmJNc05jWXFBNWdIQ19US0ZnQVdhTm55RlpHX01EN3BlNlZBRG9feXBXd0xSdkJ3bndzRnVrcDJpc3NOaVNXLVFZVjNJel9OaW1hZzA2SmE2c1pqdzJnY25xaVZaempXalJJQmpySU9BNVJFRExWUkdadHlFZWJ2TEJBbmNLck5VT0xPM2R4RTNCZw?oc=5",
    "source": "TipRanks",
@@ -307,6 +300,13 @@
    "source": "TradingView",
    "date": "2026-12-17T04:41:00.000Z",
    "q": "SpaceX SPCX lock-up"
+  },
+  {
+   "title": "Jim Cramer Says ‘Get Out Of Nvidia, Get Out Of Micron’ — Picks Elon Musk’s SpaceX As Stock To Own For The Next 10 Years",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaGNKVHNsSlBhWDBGUXlkU3FjQV94ajFrbV9ucExDSkFDYWIxN3NYb2Nkc0pnRUNNeXh3a203Z2kzeVJhckdzZE9fN2NOdXc1T0hrQzBBNmpuRmNNMFlqSTY0X0hsNlhZb0lKQjdJem0tSm9lYjUxT1RtRk15YXlqOU1FaThySEl6Q2FNNWNsWElnX0N0UWJmRlRR?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-17T01:57:00.000Z",
+   "q": "SpaceX SPCX earnings"
   },
   {
    "title": "Anthropic Expects to Pay SpaceX “$3.1 Billion a Month” at Full Capacity, per Jim Cramer. That’s Great News for SpaceX",
@@ -1040,7 +1040,7 @@
    {
     "date": "2026-12-17",
     "close": 376.03,
-    "high": 381.11
+    "high": 381.13
    }
   ],
   "SPCX": [
