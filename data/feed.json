@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:20:15.101Z",
+ "updated": "2026-12-19T00:31:32.126Z",
  "earnings": {
   "TSLA": {
    "Q3-2026": {
@@ -190,6 +190,20 @@
  ],
  "news": [
   {
+   "title": "Forget Nvidia: SpaceX Has More to Lose From Anthropic’s Possible $17 Billion Chip Borrowing",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX3JicmNWd00wSWhyWVM1dUpBd2FPMzBUcGJEUFAtMDRsVjNDbkcyY004cC1hMGZxcGFqX1pVVVQ3MjdEOXVZM0pBMmp5SXQtaElZamRIRElrZXpNdWpQRE5NS3lwOE9IcWREd0JiTzd0NkF5cUUyR0NBQWdzRTdLSkxDa2tUelFnQTFOUlJoVjlJY2FRZG51QmRSc3ZTc3pUazRGQUp3RWRUNXJQb2xxY0ZiekY?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-18T23:15:00.000Z",
+   "q": "SpaceX SPCX earnings"
+  },
+  {
+   "title": "Musk says Treasury will likely send SpaceX shares to Trump Accounts Tuesday",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVDF5UXhpV0FKdHc3cXA1dUt5RFpZVW9aLTN6NldJcnozc1YtY1hXM1dJOHlNMlYzNjlvZjV0UlM0dU5ja0E1NW1MSG1Jc29sNzd1NC03REZGWElSdTZkZHZWOUdFVkxncXQxbkI5LXJuVlBPdTYwSmdFVXMyZ2NoYkliazhHUDZSY1hSQ3hobE9qeF9wWS0zYmdxMkQ?oc=5",
+   "source": "MLQ.ai",
+   "date": "2026-12-18T22:56:04.000Z",
+   "q": "SpaceX SPCX lock-up"
+  },
+  {
    "title": "Tesla’s $1 Billion FSD Run Rate Is “Not Going to Move the Needle,” per Gary Black",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUzY0Y0FEdFpFaVE0NTR5U0dGR0J4U2pkV0dvRWVYZmJ6QUI1NXpCVEgtXzhySnRQbHAxRVZqamZhQWJKZWgzN25uMVpwcUxGSktIM0dUWFJtRUZFVVkzYjBBbVBZbVZtbVN4VGwtQzFHeDNOWlNfZms2dDllY2dRWG8xUmZweDRveUE?oc=5",
    "source": "TIKR.com",
@@ -211,11 +225,25 @@
    "q": "Tesla TSLA earnings"
   },
   {
+   "title": "Space Exploration Technologies Corp. (SPCX) stock price, news, quote and history",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FdjlSV3JDNDQyZmFXMkxBdjZ5WW8yY25sa09pb3lpeXAzVGxwcHdMSWpjZzJQRkpMUjY0NmdKWVBjYjBfZU01enNaRmI3ZG5PNlE?oc=5",
+   "source": "Yahoo Finance UK",
+   "date": "2026-12-17T22:58:05.000Z",
+   "q": "SpaceX SPCX earnings"
+  },
+  {
    "title": "Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUGxuUW5iMTU4ZGcwWW5vUkprQnFMQXNHenlhVzRtOHVUd1RKbWpmc1ZSOGxreHlHbFA3S196SHpiVHd4dVd4RTMtNEYtT1l5d2E0Q3BDNDFDVzdSTC1aYXBONU5FQjE4eXd1NDRRN3lqcW5HZlN3Z1BPdEpka1hpZ25HSmJOVkhaRXFLX0diTm9OM21oY3ktLUcyZVA1M3BPWWhNTQ?oc=5",
    "source": "TIKR.com",
    "date": "2026-12-17T22:41:15.000Z",
    "q": "Tesla TSLA earnings"
+  },
+  {
+   "title": "SpaceX (SPCX): Colossus 3 Expectations Mask the Cash Flow Burden",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNDQ0bEphT3dLRlp4aVZ1aUg1VW9MdEFrUU9CVnZ3SUtBcFZmUUNTRmxIUnctXzZyMWRzTk0xeFBjRHJMSFg4RWNuYW5PeVNIbXZqdXhWanc4b05JTzFCVTJPRUpadjV3dDJFekxTQkZGWG9keTV4SXpzNnpBeVFRcG5TcGxSbERlbXkzV3RpRlNJZWh0NkRzQXNsVGllQy0xZ1E?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-17T19:57:13.000Z",
+   "q": "SpaceX SPCX earnings"
   },
   {
    "title": "SpaceX Waives Musk’s Lockup So He Can Give Kids Shares Now. Should Holders Worry About the Precedent?",
@@ -232,18 +260,11 @@
    "q": "SpaceX SPCX earnings"
   },
   {
-   "title": "SpaceX Stock $147: Musk Denies AI Chip Report as the Six-Day Winning Streak Ends",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaXlmY3pUMkcxUERGRHBjSmo2eEpocEZKVEhmMGdfZV80RXVLSnlEa3FGNWpPNl92WVhFQ2Jab25uRTF5ZWt5YlVxelVtWVVmV2Z2ZDA3SEY5cGlleTRrbXpzOXpxMzZEN1BCVW4xT2Q3c3pCOVhWWC0tVDlDcWF1cGFYYW51cWlBRzItZU9FdjVRUVVZLVFpdHdndnlrS0EwRndtRUFCUEhlQms?oc=5",
-   "source": "FinanceFeeds",
-   "date": "2026-12-17T18:58:58.000Z",
-   "q": "SpaceX SPCX lock-up"
-  },
-  {
-   "title": "SpaceX says Musk can gift shares to children after lock-up waiver",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPejg5NmpQWE16LUo4NmVqaHMwa1hKM21vRXVJUFBMUW44Wk1rZHQ5anFXdTRRYnBvQVZobnNRRjZ0bUNxNG1nUm1uMnYtS1lRbHVHbkxRNUg4RldZSzY0QWlqVUM2b0hfc2p6ZHprWG42RGlwNUpnQUpyLVczdmM3TGRiV24zYUJMdmVTS1ZoY1N6clBXQVczb3ozSko4SjV2VGdqSnRJWnFWOFRleGRFcXZ6WGotWXJqVlZiMnM5YXdJT0RhR2lqbXlqQU1wQQ?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-17T18:19:36.000Z",
-   "q": "SpaceX SPCX lock-up"
+   "title": "Cathie Wood's ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSDJWbXpBRFJZeVJ4TlVEMmRSZjAzYXh6NUN0TWJGLUdVcDNOdHVTVGVGUDRXcTNBbGlpU3VPRXdYN0M1LWdsbU5hT1hQT1o3anl1TGFYOExCWDNYOWlsR0FqdndUNE5vZWFDd0JUa3gtZzByc09BSmFzcE5reFZfZC1tQUg0RFFnUVVycUFmRGpZMy1pdGRBRmc1bVhRNlJ4Y1pzZGsyNHd0SGkzLWM3SEs0LXJVenhsWm51YjRHanlTUHZJQXB5VU1rN2xJWkZ3Sjd3R1Rn?oc=5",
+   "source": "24/7 Wall St.",
+   "date": "2026-12-17T17:17:00.000Z",
+   "q": "Tesla TSLA earnings"
   },
   {
    "title": "A 65-Year-Old Who Bought 1,000 Tesla Shares at $311 Just Watched a Tech Rally Push It Up 4%. Here's How Much His Gain Has Grown",
@@ -260,20 +281,6 @@
    "q": "SpaceX SPCX earnings"
   },
   {
-   "title": "Space Exploration Technologies Corp. (SPCX) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mRHFBcDFldmxyZHp2LTB2Z0hUM0R6Y0l2akcyU1NjVXN2YW9wYVVTRFUtdnRIM1JTd1llcDVKcFhobkowNUZxNVlYSE1NZ2Z6OUE?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "date": "2026-12-17T15:18:08.000Z",
-   "q": "SpaceX SPCX earnings"
-  },
-  {
-   "title": "Tesla (TSLA): Painful reality",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN1diX3BxdDZFZmVnT1NBSHdiVWFzTGFiMnc4RmpaWEpZZTY3UGdSTVFZWUhTUFZ4cUJmNFNLci0tOTJjeUNhOVZNRmN0dlI2RGI5ZWVJRXpfZjBNdVhzLXJaMXpuU2FVb2QzcVdnajl6Wm9Ccjkya0dwNC1MMlppdGJNczVOeGxiUTBwZFZieldQRzJFMUV6dw?oc=5",
-   "source": "Smartkarma",
-   "date": "2026-12-17T12:19:03.000Z",
-   "q": "Tesla TSLA earnings"
-  },
-  {
    "title": "MU, NVDA, SPCX: Jim Cramer Says ‘Get Out’ of These Two Stocks and Picks This One for the Next 10 Years",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcDBkZ2ZSUVVJMlZWRXEzR1k4WUFsVVpYQkNPRzFJd1pqTjF4SEJHTVlMVHBBMG14bDRMSlRNNnpZenFZTGZ5dkQ3UlpGYTYwaUtIUHdzR0FTOE1aZlRieUFtM19GRzBrR3VTZmNxOG5NSjdXYUdRZnoxekk3UkQ3ZTJMX3dtX2FXMXBMdGVHZ3l6eWdUX0R0eng1QXN3dWYtNk91a2hmSEZBaVVUNlM4bVdtaWVEVC14R3pyWGVRZ0J3OTlkX1E?oc=5",
    "source": "TipRanks",
@@ -281,15 +288,8 @@
    "q": "SpaceX SPCX earnings"
   },
   {
-   "title": "SpaceX (SPCX): Colossus 3 Expectations Mask the Cash Flow Burden",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRlRlZkJGWHZUV24wQ2x6dURjNnZUZGgtYngzLTNycUhtejBtVzVUQkpZOGhhUTFyWmp3UnJtRnltNExYZm10RUFwejdGbkpabGZKbExUNnhsQlcyZ1RuZHRFZFZFQnpCZ3ZwMlY2ZFhZY1lidzhXWEMtX01JazVWdnFZQ0ZjRkVwWE12Z2xNb1oxNVllbEROM3EwVmJLS2tI?oc=5",
-   "source": "TipRanks",
-   "date": "2026-12-17T11:57:13.000Z",
-   "q": "SpaceX SPCX earnings"
-  },
-  {
    "title": "Elon Musk Gets G Sachs Waiver to Donate SpaceX Shares to Kids During Lock-up Period",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNODJyOExiM2dGTE1OcEVMSF9sOUZIQi14NjBycDg0YllraGRrSUJ0TTNNV1Q4dXFONG5aaF9LbUFrUTltNDRDUERCU0M0S2dJcC1sLXFFUlhuVmRLZHhBOV9qQkVlTUVwWnlwZjJxLXM1TnRlN1ZhSnFCbzFITEZIendkSHhqU09tM19n?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOGlvWG9MNGtYejlkSWg4WG1qc3FFN3Z6akFaVlVYc0h3azR2Z1BSWVlyWUdhMXdzTmtuR2F3MVNFWVYyVk4zblFpdjlkM1pIQzc2ZTdfTGxLYmVGRFRYRWVvMEpaRXFhYlBXeS10ZlBuN3owVjNFZi1DaXRENWh2Sk5zRmU1b0w5aThR?oc=5",
    "source": "AAstocks",
    "date": "2026-12-17T07:37:00.000Z",
    "q": "SpaceX SPCX lock-up"
@@ -330,6 +330,13 @@
    "q": "SpaceX SPCX lock-up"
   },
   {
+   "title": "SpaceX says Musk can gift shares to children after lock-up waiver",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPejg5NmpQWE16LUo4NmVqaHMwa1hKM21vRXVJUFBMUW44Wk1rZHQ5anFXdTRRYnBvQVZobnNRRjZ0bUNxNG1nUm1uMnYtS1lRbHVHbkxRNUg4RldZSzY0QWlqVUM2b0hfc2p6ZHprWG42RGlwNUpnQUpyLVczdmM3TGRiV24zYUJMdmVTS1ZoY1N6clBXQVczb3ozSko4SjV2VGdqSnRJWnFWOFRleGRFcXZ6WGotWXJqVlZiMnM5YXdJT0RhR2lqbXlqQU1wQQ?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-17T04:46:41.000Z",
+   "q": "SpaceX SPCX lock-up"
+  },
+  {
    "title": "Goldman Sachs waives Musk lock-up on SpaceX shares for Trump accounts",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUFEya3Rma0J5dzhOaXBFNDZpYjZJZjVQVUtzdk1lUWV2Si1nejdxNUVjUHRjMFVyYkVfcHJpSEZ4VEhrREIwMzRlVmtac09hcmc2eENnQ044QlBzUXpFVjhjTDZiU3JCdGlobW1PNjQyclRaSlV3ZW00WGJQM3R5U3JZSVk4Q2hUMXV1cFBWc0dZbG1nYWRlSUhpM19ucDc0QUNjYk4zNXl5eTJiU2FlMERxa0JlVEZiVzd1WFN6ZEhZOV9YaXlKOXZlNl8?oc=5",
    "source": "TradingView",
@@ -341,13 +348,6 @@
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaGNKVHNsSlBhWDBGUXlkU3FjQV94ajFrbV9ucExDSkFDYWIxN3NYb2Nkc0pnRUNNeXh3a203Z2kzeVJhckdzZE9fN2NOdXc1T0hrQzBBNmpuRmNNMFlqSTY0X0hsNlhZb0lKQjdJem0tSm9lYjUxT1RtRk15YXlqOU1FaThySEl6Q2FNNWNsWElnX0N0UWJmRlRR?oc=5",
    "source": "Yahoo Finance",
    "date": "2026-12-17T01:57:00.000Z",
-   "q": "SpaceX SPCX earnings"
-  },
-  {
-   "title": "SpaceX (SPCX) Stock Price, Quote & Analysis",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZbEpJOGU1a0FtcHZZV282U3U3YVFNSVg4WHpjXzA1TXlqa2lDdXByZmU5aTRISHBaTGMtaHR4ZTZuTHVqZ3JjeFA2N24?oc=5",
-   "source": "TipRanks",
-   "date": "2026-12-16T21:00:00.000Z",
    "q": "SpaceX SPCX earnings"
   },
   {
@@ -1044,8 +1044,8 @@
    },
    {
     "date": "2026-12-18",
-    "close": 392.57,
-    "high": 392.71
+    "close": 393.33,
+    "high": 393.82
    }
   ],
   "SPCX": [
@@ -1706,8 +1706,8 @@
    },
    {
     "date": "2026-12-18",
-    "close": 150.13,
-    "high": 153.3
+    "close": 154,
+    "high": 155.2
    }
   ]
  }
