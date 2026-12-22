@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:04:37.552Z",
+ "updated": "2026-12-22T07:41:32.332Z",
  "earnings": {
   "TSLA": {
    "Q3-2026": {
@@ -190,10 +190,17 @@
  ],
  "news": [
   {
-   "title": "Tesla SpaceX Merger Ends: 2 Hardware Stacks Apart",
+   "title": "SpaceX Starship Poised to Lower Satellite Deployment Costs, Starlink Profit Margins May Rise Further",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV2U2NV94WWpWOWVxNTltQWNxbFRaNEZDcFdOdzFQa1RrZDJsVVdpVVpMc3doMXB5cUxzQ1NSZ2RmelBUM25yeU5PYUY5RGlRUzU4SldyVERKS1FzZ25KOTZ3b19CU28zM0xhSTczREM0OWN0OFhpem9rblZEb1l1Y1l4SWZPUnc0OGZwa0hzUXlaNkp0ZXIxYWF1WjRkWE55MVFLeUV0cTk3Z1ItaVZtN3Z5TDZkTVZ3bW9fdmI1Qjd2YjA?oc=5",
+   "source": "TradingKey",
+   "date": "2026-12-22T03:40:16.000Z",
+   "q": "SpaceX SPCX earnings"
+  },
+  {
+   "title": "Tesla-SpaceX Split Keeps 2 Hardware Stacks Apart",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWlJWVlFCdHJCdnMteFRZUTRlRGFMRDZMS0JvVkpyeEtsbFFsd1dKR2taY2F1QjlkbWNJOFVIMDdNMVpwTEtyR1p6WHkzZGhiQjgwRDZNbmt4ZkQ4UW92MTdIQ1lxVTJKX0NMeTlORHpWYWdqU0RhRkJ3TzZkZWE0TVdrRl9aeWFrZUtUVkV4OHd4ZjYwaU8yZg?oc=5",
    "source": "shattered.io",
-   "date": "2026-12-22T03:01:28.000Z",
+   "date": "2026-12-22T03:01:29.000Z",
    "q": "Tesla SpaceX merger"
   },
   {
@@ -211,6 +218,13 @@
    "q": "SpaceX SPCX earnings"
   },
   {
+   "title": "Tesla, Inc. (TSLA) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VZWIxaHkwRExNTVVvX001SXhiVE9IcU9RUV9qWHpzVGpsOElxYzR6VnhGU2tLYlJXS1QwZG9UZ0YteWpxOXFEbGU1em1WMDFGM0E?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "date": "2026-12-21T20:09:46.000Z",
+   "q": "Tesla TSLA earnings"
+  },
+  {
    "title": "Free SpaceX Shares Hit Trump Accounts Early: Who Actually Qualifies",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93b0RqQ001QlFkNk40WWVWTTdLdlBFOC1DU2oyWVMzQ21jYjlDNG85VG5hTGdrQndmTHJDSXlWbUJyVG1feFdoMV9jUkZHaFpydDkwNF9FelUzazBwQ1VKUDJSaGtIa1ZpZVhNeXlvZnNsSXlERXl3cg?oc=5",
    "source": "Kiplinger",
@@ -225,15 +239,15 @@
    "q": "Tesla SpaceX merger"
   },
   {
-   "title": "SpaceX (SPCX) Shares Credited to Trump Accounts",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUlhlQzBQOGFsdWdyRjlwc3dMY2JhR2ZOdmczZWFhUDM2NlB0ODRIcXRoN1dtYVJiaDVlVEFETF83LU5yODRnUzF5VHFyQzNBTHIxd0psaTJTWlhuTGRxWFJSX2xnbV95Z1BvUG5fa0F1WkV6em5VeFJlc1Q2VEpvYURjUzBfdnR6U1pPaQ?oc=5",
-   "source": "GuruFocus",
-   "date": "2026-12-21T17:39:20.000Z",
-   "q": "SpaceX SPCX earnings"
+   "title": "Tesla Is Back Near $400 After a 14% Run. Is the Rally Real?",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNelJZTGN0WXFrWkNpa29rYlRpRUo3TG11dWd4VEY2TTBVUlZpcVRkWVBUVHhrNUlsOE1qMkRscE9GRlp2OGNQbjdYczdCR0t5cHRYNGpWS1BFNTAycFlaTUFZT1N6cnZfblNPZk9EX1RYSk5aSDcxeWdDSDBPM2JmWUhkMzFHdV9oZG1RQlVJRWxjTzdkb24xeVg1d0wyLWZ2?oc=5",
+   "source": "24/7 Wall St.",
+   "date": "2026-12-21T17:47:00.000Z",
+   "q": "Tesla TSLA earnings"
   },
   {
    "title": "America’s Chinese Car Ban Could Cost Tesla More Than BYD (NASDAQ:TSLA)",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVGRfRFpTVklQT3gta1AwSmQ3MWlIcktMVkM0cUJRN0hvb0NVQ3VvM0xpTTY5blZKTDg0N3JXUmRkaDNZMjA5dDNRd3ZxdTlLN0FlR2syUk1LZ0RJT2tIQ0M2RWVZZlhRS0ZGemhEODNSN2xhajA5LUJzZGlnZzVBT19CWGlfTGxHTjU0YTB4ZUhJaTRIRy02ejNfdjNQc0RmLWZVTTVyUGIyamROZE5VdEhVcmxlWDA5dDlLelBB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2hhc1lsLWhJbkxieXo5WGsyOVVQMk1VMWpXWnBHNXlXYnNFMkpORDJjUTBzdkdPX1RySkhpRHpTQWoyMS1UX25HNGpUNkM5elZZTnZCVW90REJ0clRwVGo1RFE1bHZwZDJUT2RqbUo1NmpOcjhfUjg1YkJTdmh4dWxCV3dzeVBObjZZWUZBQ1FHVUZEaEFoai1XeFE?oc=5",
    "source": "Seeking Alpha",
    "date": "2026-12-21T17:11:15.000Z",
    "q": "Tesla TSLA earnings"
@@ -250,13 +264,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM2M1ZW01Sk9SVWh5WWNRd0NmTWNfaTJuZmRNMm5RdVVxck5Bdm1GV0tfVXVqaU1VR2hERnFmOV9pZjBabWU0OURuZjluNkNXTHlWLUxTZ2hKdlhmU3FteHFTaDRpRGRPRlJhc1laNmhKR0JFV2M2QnJzbm1yNDBfdVNqYkxKUW94QmpHbkJ0TEJ3a0oxYTE0cjh5cE5ONVJDWVpPR25xU0IwNGdlRC1wbXlXR1hsWmxQ?oc=5",
    "source": "TIKR.com",
    "date": "2026-12-21T15:22:52.000Z",
-   "q": "SpaceX SPCX earnings"
-  },
-  {
-   "title": "SpaceX Stock Fell 22% in Its First Month in the Nasdaq-100. Now It’s Anthropic’s Turn",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTGc0TzB4TjlhSXVzYWMtWUZXeFNYTEV1NFNmblFiUG5selBYNFZIQWdZSmdwVDYyLTdWU2hwUFVIeVdrXzNxaWNxdHJVQXFmeGtzQ3hQOHdSbHlFcFVzeWt6ZG9ENHBRSEFmazZoLXB3S2tpUmZHaE1wd3BCVnJQNW1vQkxEZU94VjBlNTROajQ3V0VQdkV1SUVFNHFCTzh6emJmcUJjb282SFNoZkFiNmdGYTRHNEtZYXVSNEw5LUZQd28?oc=5",
-   "source": "24/7 Wall St.",
-   "date": "2026-12-21T14:37:00.000Z",
    "q": "SpaceX SPCX earnings"
   },
   {
@@ -307,13 +314,6 @@
    "source": "24/7 Wall St.",
    "date": "2026-12-20T14:52:00.000Z",
    "q": "Tesla TSLA earnings"
-  },
-  {
-   "title": "Crown Castle, American Tower Stocks Catch A SpaceX Boost — Which Tower REIT Does Wall Street Favor?",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNzh5X0NMeEFmZk9RMUc1bHhlaE85UHV5UXBCQnpmZ2sxQUFsS0lQeUpZLU9RYll3SU0tRWh3VG1EZzB3NnRJcWVHcXU1RFI0REs4aVlleFJ1NC10dTFWcTQ0ZklFQldRTFJSRUVrdWtyZGFXWFdMaGZjZVJ6RUpFbkZZeWgzU3RFVnNNR2hYSHNfRzJBcnIyN3h3UjFxdkFmNmY0aU1IUmJId2paV2pDUlQyc0hBWjQ5WHl6aWtuZHdnYXZhTHJoT0JkakZCcTkzTmpjQ3dlekRRaEdpRHI4NVdJazM4aUNsOTVMaUh1X3U1dw?oc=5",
-   "source": "Stocktwits",
-   "date": "2026-12-20T14:33:34.000Z",
-   "q": "SpaceX SPCX earnings"
   },
   {
    "title": "SpaceX-Tesla Merger Has a “Strong Likelihood” of Returning in 2027, per Gary Black. SpaceX Holders Would Foot the Bill",
