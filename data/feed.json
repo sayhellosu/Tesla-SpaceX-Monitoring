@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:29:36.056Z",
+ "updated": "2026-12-24T01:57:43.927Z",
  "earnings": {
   "TSLA": {
    "Q3-2026": {
@@ -190,6 +190,13 @@
  ],
  "news": [
   {
+   "title": "RBC Capital Reaffirms Their Buy Rating on Tesla (TSLA)",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVkZCOUVnSUxiS3h0d2lEdklqREExYlpSZHYxNmRlSXQ0UHh6ODBWVEN0SnAyaVB1YUFqQlFVQklYZjVnSmxUYng5dUpFYzlyNW9jQ2lzY2dfa0dweDAtSnU1Q3pyaFczTDZEc3ZYdm9KSjdRWWNQNjhTN0hmdE5pbzdiaUUwcEt0MnNGckIxV21zR2RmN2RDYUJnSGhkSFNrZW9xVWw1ZUJ3Q1FtaWVtdVFOa1Q3REs5RFdJSTdDXzViVlBwTkRraWFqOE5hRkxnODJV?oc=5",
+   "source": "The Globe and Mail",
+   "date": "2026-12-23T23:03:15.000Z",
+   "q": "Tesla TSLA earnings"
+  },
+  {
    "title": "Musk: Adding Grok Bot to iMessage Is “Super Easy.” SpaceX’s AI Agent Now Rides on Apple’s iPhone",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb3YzWkVoOWZ0V05CR3VsOWFLcHRIbjJaUG9DQ0wtTmtYai12ZjZIdnRpYk50S2MtekRpYmNrUGhrbzEwWHZEN3pYTk96ZVc0T2hhamFUZzVkaXBOenVYZG9JeV9xSXFoT1d6R3NUV29jNnBLTGt5ZTR0RUVhUGFvNmFjVUM5MmFMSzlVbFZ6WXlCUk5VellVcDZ2Szd5dC1iaTZHeVJDT3N4TzdDRUtEMDhwaW55SUVyWUM0LU83bXJMeVA2WG9mSA?oc=5",
    "source": "TIKR.com",
@@ -207,7 +214,7 @@
    "title": "Space Exploration Technologies Corp. (SPCX) Stock Price, News, Quote & History",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mRHFBcDFldmxyZHp2LTB2Z0hUM0R6Y0l2akcyU1NjVXN2YW9wYVVTRFUtdnRIM1JTd1llcDVKcFhobkowNUZxNVlYSE1NZ2Z6OUE?oc=5",
    "source": "Yahoo! Finance Canada",
-   "date": "2026-12-23T20:36:17.000Z",
+   "date": "2026-12-23T20:59:43.000Z",
    "q": "SpaceX SPCX earnings"
   },
   {
@@ -251,13 +258,6 @@
    "source": "24/7 Wall St.",
    "date": "2026-12-23T16:04:00.000Z",
    "q": "Tesla SpaceX merger"
-  },
-  {
-   "title": "Musk Calls Cybercab “Something Special.” Tesla Halted It in Two Texas Suburbs After a Crash. Bulls Need a Restart Date",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNMThvTjN0LXdUMWhtYkUyOGZjTDZyU09qVXB1a2tReXBWc0tJanIxRlMycEN2VGZUWFh0cmdfbTl6dnFMeVloVkxPMm4yZTJ4WnlOdXJGczNsQjdsb3BDMGNtSHBxSlBxYkc2c0dIS19LMFY2MjZTWUJRbmpZM1dWZDhsRGxkSXdWWnlTTUhweXhXV0p5cHBlaUVZMkQwTlBaYkVvbHFrX01saW9MZG9xYVJGZVVkYjUzb0t4TnlBd1ZOYjhwenN1Ylg4WklfTGhJVWw5LVBoTEc2cURDRUhPNVc5S3E5RGNQUTdWbGF6bmhUUEVleWdKSWZtdnVCOGlQR0JmUDRpNGk0dm1nSFE?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-23T15:49:15.000Z",
-   "q": "Tesla TSLA earnings"
   },
   {
    "title": "Dan Ives Raises His SpaceX Stock Price Target to $250 and Still Expects a Tesla Merger in 2027",
@@ -330,6 +330,13 @@
    "q": "SpaceX SPCX lock-up"
   },
   {
+   "title": "SPCX Stock Quote Price and Forecast",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mNFpQdmpQSHpfbjh0RmFkcGxLQ1d1dWxoeUoxMTUwM0pnRmYwRDVjMFlvdVNKQm85LUsxSjNVZFlSZm9iSmYwRkJfSVhlNmtK?oc=5",
+   "source": "CNN",
+   "date": "2026-12-22T08:04:00.000Z",
+   "q": "SpaceX SPCX earnings"
+  },
+  {
    "title": "SpaceX (SPCX) Stock Forecast & Price Prediction for 2026, 2027, 2028–2030, 2040 and Beyond",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTW96R2JyWUNHYzhBdzliclNjV1Nub2NpWWUzWFMxR1hkbE9vRWc2ekU1LTFELTQyS2FxSjBUeUFnVXRKLVRaUWZpUHBES012WXpfTmkxYTQ4VEhBaUcxV29IYzBnWllOMFg0N2xCSkM5VzdudDBNT2pLeXFST2tsSVFXTDlsRndG?oc=5",
    "source": "LiteFinance",
@@ -356,13 +363,6 @@
    "source": "TradingView",
    "date": "2026-12-22T01:53:00.000Z",
    "q": "SpaceX SPCX lock-up"
-  },
-  {
-   "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVjk1a3drd0dXZUw5ZUwwVDhiRlNFdjlGRUphREw5UjduV2duYUQ4c21Obk81UXNzSy1JNlRqcWx4ZUdVUEpheGdEOWw3dlZ4WWJld1kzWjVUZWhwQno1dnJsdEY3Z1VGVThxU3NTUGNlU250LTl0dzdrZUQ0MHV2VTlaTUtETE9FcmJ6YnFBRjJ3Mm9Da2NjdmRfX2lid1Qyd1ZrWV9iY1ZBZWVHb2hzZ1YtSWxFaFU?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-21T23:45:01.000Z",
-   "q": "Tesla SpaceX merger"
   }
  ],
  "prices": {
