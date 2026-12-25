@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:53:49.597Z",
+ "updated": "2026-12-25T02:43:26.653Z",
  "earnings": {
   "TSLA": {
    "Q3-2026": {
@@ -295,13 +295,6 @@
    "q": "SpaceX SPCX lock-up"
   },
   {
-   "title": "Space Exploration Technologies Corp. (SPCX) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mRHFBcDFldmxyZHp2LTB2Z0hUM0R6Y0l2akcyU1NjVXN2YW9wYVVTRFUtdnRIM1JTd1llcDVKcFhobkowNUZxNVlYSE1NZ2Z6OUE?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "date": "2026-12-23T21:12:58.000Z",
-   "q": "SpaceX SPCX earnings"
-  },
-  {
    "title": "SpaceX (SPCX) Could Miss Musk’s AI Target and Still Beat Estimates",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3VBYmQwN1ZCZTFNTlBxaDF3dkd2c2tTNDN4a1FNVlg1TWVpOHRtNmsxOENQcnIwWWxzakN2OHV2VkdtRFVnaWM4eUU5SWVRZlplSHpvZk01cGh1bU8yalRiSzFGNi1IMGU1QXI1YkpyNUItRjFpRDhUSDdNZnRuZnhGWEZycjdVelp4aGJzeXNWdGVwZVE?oc=5",
    "source": "Yahoo Finance",
@@ -363,6 +356,13 @@
    "source": "24/7 Wall St.",
    "date": "2026-12-23T13:52:00.000Z",
    "q": "Tesla SpaceX merger"
+  },
+  {
+   "title": "SpaceX upgraded by Erste Group",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11YkRXX3N1VGE0Um5XSm9XOWZuRklyS1h0cnZkQnc3MUFEVGY5ZGtJYmtpUFBuRHpDdmR3MDZTejl1Skp0NXBsZmVYWlVYbE5fNE44a1VrVFlValY0R3VGMVBjU2ZTaTRIenB1eXZRd1JveExiOGloNDQ4NV9Jdw?oc=5",
+   "source": "Quantisnow",
+   "date": "2026-12-23T12:31:21.000Z",
+   "q": "SpaceX SPCX earnings"
   }
  ],
  "prices": {
@@ -1061,6 +1061,11 @@
     "date": "2026-12-23",
     "close": 394.02,
     "high": 394.99
+   },
+   {
+    "date": "2026-12-24",
+    "close": 393.52,
+    "high": 399.5
    }
   ],
   "SPCX": [
@@ -1738,6 +1743,11 @@
     "date": "2026-12-23",
     "close": 154.91,
     "high": 159.9
+   },
+   {
+    "date": "2026-12-24",
+    "close": 155.15,
+    "high": 157.2
    }
   ]
  }
