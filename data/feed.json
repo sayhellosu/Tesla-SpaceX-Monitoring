@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:18:11.157Z",
+ "updated": "2026-12-25T07:49:22.647Z",
  "earnings": {
   "TSLA": {
    "Q3-2026": {
@@ -190,6 +190,13 @@
  ],
  "news": [
   {
+   "title": "SpaceX (SPCX) Achieves First Full Starship Recovery as William Blair Reiterates Buy: What Reusability Means for Its $2.1T Valuation",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaXZ3cEJxbUpneThoQWpjby1velE4T0o0RGEwc0VmeGlrRWZYYlJmNHRDQXVvb1pBYzV1UUtRU01PY00zdmhYUmZhdjV3eDU5Qi1ZVGdBb3NzdHBqeE0tS3huVE1Cb0RGMXE1TEdSX3ltbUlITkxXcmpGajNKZGpLbGU2NUZvcFZqNzlPM1lSMWJLc0hucjZRMl9TNDlFeFRSTS1QdDIwMEJQWEJRMjZQVlo0RDRLWFY5VGxOY3N1YVN1QzNvdnBGVGRR?oc=5",
+   "source": "MEXC",
+   "date": "2026-12-25T07:10:20.000Z",
+   "q": "SpaceX SPCX earnings"
+  },
+  {
    "title": "SpaceX AI Revenue Jumps $5B to $7.6B as SPCX Rated Buy",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMjhJOUVMZm5uSnB3M1ZUaEJITHAwQU1oelJRNDEtODhIdzFKZWN3cXJJbDBJWWR0S0dvSjBZcTlzMDc2clpzdVE2SkR0WTZuVHVxV1c3QUZDRXRLMjRqWGxrOGpwckROZmVqOXFkSUhMbVN0MmhHcnZWbjBJNlpuU2htQ19vODMyVU5nZ0I0WQ?oc=5",
    "source": "shattered.io",
@@ -291,7 +298,7 @@
    "title": "TSLA Stock Quote Price and Forecast",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qejEtbzhHOHJnMXJRWUVEbUxyUFF0RnJuNEtEN0U4Mk4wTlIycHNTejNyYTJYQlRDMFRCMllMcGJtNV81S0RNME9IZFBSZkRJ?oc=5",
    "source": "CNN",
-   "date": "2026-12-24T02:07:33.000Z",
+   "date": "2026-12-24T03:55:11.000Z",
    "q": "Tesla TSLA earnings"
   },
   {
@@ -344,11 +351,11 @@
    "q": "Tesla TSLA earnings"
   },
   {
-   "title": "'Tesla Went From Zero to 2M Cars/Year,' Says Elon Musk. TSLA Has Jumped 12% in a Month but Is Still Down 14% This Year",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNN0dHNWlzZlFLTDJMN2Qxb2NhLXI0UklhZWZ6aEtqejdQSDhub3V2X2ltMlJLSjJGYmJ4aTBGaWdzRFc4TGJfNnRGMXF5T29JeUVHTU0tMHRKaGdkbEtkX2wxTW5pS1NJTjRzOVJCM2I2NEMxRG5SVHR4dW0yd1ROR2s1SEx5a0JRRWNHRTc4VmxKNTFmcEdFRlJvOFFWRzB4VXJENTNVY0VTdG1KQzhGaVg1Y09UenRtV3pmT1I0cENsMlFra3NoTXhDSTBmeE5HYkQ3ZXZYMU51X3RtRTFHWDdBUDFfR1lzTjl3Sg?oc=5",
-   "source": "24/7 Wall St.",
-   "date": "2026-12-23T16:04:00.000Z",
-   "q": "Tesla TSLA earnings"
+   "title": "Musk Says SpaceX Launches About 90% of “Total Earth Payload to Orbit.” Rocket Lab Is Fighting for the Rest",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX3ZKS1RHTmVOQ19LOHFmQ1VZcldHZUU2c0c4amhfZ2RZQ0lISG1DaTZpQWZpcUxMLXE1clFkMVpjZE1mV3Z6M2FPRW9iSGFJMl9uMFdHS3lYVnlWNHRtWHpIeHZsOGNHTnViNGNTUlhtb0JoLUlPYlhDakJweHF6V1hVcGF5OXdGcHV3U0x3WFRwRzZEajdkWG1NOFRXWEN0YTRMTHdSQXBoeWlsMFBLay16X3dpY0M0TkxwVHlmdFdzR19remF3?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-23T15:45:35.000Z",
+   "q": "SpaceX SPCX earnings"
   },
   {
    "title": "Erste Group Turns Bullish on SpaceX, Broadcom as AI Revenue Surges; SpaceX Sees 77% Upside",
@@ -356,13 +363,6 @@
    "source": "BigGo Finance",
    "date": "2026-12-23T14:35:00.000Z",
    "q": "SpaceX SPCX earnings"
-  },
-  {
-   "title": "Dan Ives Raises His SpaceX Stock Price Target to $250 and Still Expects a Tesla Merger in 2027",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQTVnWjVHVE1xdVB2NkZlNzlRZWdhN1pzeVl1eDVrLXI0RzA2YVNoSkRiVWhpV1BGMjdBdUJWa3pTY3RocllUaEpNQUE1N1FTa0JsWnI5dHo5LTVjRjhaemhKWEJlM3FxcERYY2ZteWtoNzBxdnYycXpkMW1kcy1rdzJlUkUycG1wTC1nOEVIQ210UGhObDNjQzVYMTJlWHpCeEhvUE5TbUhlUWhNX3JFaF96OHkyTEltZ3FkVWxfcmxZalg2dGJaNnkzLUFqWGI3TTVN?oc=5",
-   "source": "24/7 Wall St.",
-   "date": "2026-12-23T13:52:00.000Z",
-   "q": "Tesla SpaceX merger"
   }
  ],
  "prices": {
