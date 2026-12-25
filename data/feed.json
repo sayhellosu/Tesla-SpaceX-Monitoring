@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:43:26.653Z",
+ "updated": "2026-12-25T03:18:11.157Z",
  "earnings": {
   "TSLA": {
    "Q3-2026": {
@@ -288,6 +288,13 @@
    "q": "SpaceX SPCX earnings"
   },
   {
+   "title": "TSLA Stock Quote Price and Forecast",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qejEtbzhHOHJnMXJRWUVEbUxyUFF0RnJuNEtEN0U4Mk4wTlIycHNTejNyYTJYQlRDMFRCMllMcGJtNV81S0RNME9IZFBSZkRJ?oc=5",
+   "source": "CNN",
+   "date": "2026-12-24T02:07:33.000Z",
+   "q": "Tesla TSLA earnings"
+  },
+  {
    "title": "Elon Musk’s SpaceX (SPCX) Stock Giveaway: Dilution Math, Lock-Up Rules & What Investors Missed",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55SGdMSDlvRG8wa1Mzdk1FeG9Udzh0NGlWdWxrOWxXdXI4UGxva2xnMHlWTXZaVG5fNy1rSjJMQUdtbG5LZllrVWJVdFlBTDE3Z1h3emlEdzFYaUw0NElUQi13?oc=5",
    "source": "theoptimist.news",
@@ -356,13 +363,6 @@
    "source": "24/7 Wall St.",
    "date": "2026-12-23T13:52:00.000Z",
    "q": "Tesla SpaceX merger"
-  },
-  {
-   "title": "SpaceX upgraded by Erste Group",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11YkRXX3N1VGE0Um5XSm9XOWZuRklyS1h0cnZkQnc3MUFEVGY5ZGtJYmtpUFBuRHpDdmR3MDZTejl1Skp0NXBsZmVYWlVYbE5fNE44a1VrVFlValY0R3VGMVBjU2ZTaTRIenB1eXZRd1JveExiOGloNDQ4NV9Jdw?oc=5",
-   "source": "Quantisnow",
-   "date": "2026-12-23T12:31:21.000Z",
-   "q": "SpaceX SPCX earnings"
   }
  ],
  "prices": {
