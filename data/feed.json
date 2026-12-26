@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:15:51.194Z",
+ "updated": "2026-12-26T01:12:57.713Z",
  "earnings": {
   "TSLA": {
    "Q3-2026": {
@@ -190,9 +190,16 @@
  ],
  "news": [
   {
+   "title": "GM (NYSE: GM) Earns More Than Tesla (NASDAQ: TSLA) Yet Trades At A Fraction Of Its Value As Detroit Quietly Wins 2026",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVTNPc3BZTHV1UkMyOE13OXpjS2NwcDRiek8wckRpWXFyRWlncnB0aFpmcU84SzJBUFZrQXNISGROcGkxcjFXSWM3NVNJYjctSjVOSkIwU1RGMGVCRDVTd29sby1SRHZ4Mm5pNU85ZllvUFl0dnM1dUtIZy1YSXc0ZlZYaXBYRWJHaWJaM3F2bEpIMHBrV0thcE15MFdpc1FxZEptTENXLUdEQ0pHVW52cUMwMy05cVF3UE9oYVRMNGIwOGJ3MzRabVp4LVljc3FFY2ltTXNoNXl1NDdJZWpyeHpuVElYY3A2aUxKQ3NELVFPdw?oc=5",
+   "source": "Foreign Policy Journal",
+   "date": "2026-12-25T22:29:00.000Z",
+   "q": "Tesla TSLA earnings"
+  },
+  {
    "title": "Meta Platforms (NASDAQ: META) Looks Undervalued At 24.9x Earnings While Tesla (NASDAQ: TSLA) Trades At A Staggering 431x, Signaling A Stark Divide Heading Into 2027",
    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPV1ZDRmZtdGNnT2xTWnE0ZHJOVFJTeXQzUGR5c1RLMlZvMGs1V3FtV0JlcEpiVTRScDNxOS1SUllxLTVBc3RqSzJWUWprOUJ3MUw3WlR0OEdndVp6YlFaRER5a29UTE1NcTRXRXVvazZrak1LR1dRTkVZN01sTk5GNW84YjlCRUFacW5pMEhIemEyTUMzd1VkM25ydGxTcENoeEhZM0c5V1lFazU3UmtBQXJBSW1mVVQ1SU9udVMwalNhVm1hb3o0cjBfbmt1ZTFGZ1c5R2dyT3B5ay1lVXJIcWZ6LWFPZnZsX29LeVJTbElja1JISWp0eEJwc1dxbVI2UnpJZFpCRVdzMGczWlVFaFEyWURjVUQyYW1iT09CNzJpa29IdXJsT2FUczU1Ulk?oc=5",
-   "source": "www.foreignpolicyjournal.com",
+   "source": "Foreign Policy Journal",
    "date": "2026-12-25T18:03:00.000Z",
    "q": "Tesla TSLA earnings"
   },
@@ -208,6 +215,13 @@
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdHM4bnRYdFBGMVIyTTlPb0I5VlR1TkhLNGJzSWtEb0hoZG9JOGk3cHNkQ2wxTkRidlpveTRTanQ3Nms1OGcwM2M0bnR6RzdKWUR1QWppUXMybERQWXZMRWtJQlc0NURrN195N2d2N3A2bkgwVXFyQ2E1NDdsc0FnYWFJazF2YjY2NWFMNGhOdDBsbnNxTkZ4UDMtZ1B6VGdubVNGbmdXVE02RXVlT1dadlpPTnZwWUlMU0tHWURGTVpKSFNLbnY1dlF6Y2ZkTzdWUG5udWNUaw?oc=5",
    "source": "TIKR.com",
    "date": "2026-12-25T13:51:26.000Z",
+   "q": "SpaceX SPCX earnings"
+  },
+  {
+   "title": "Space Exploration Technologies Corp. (SPCX) stock price, news, quote and history",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FdjlSV3JDNDQyZmFXMkxBdjZ5WW8yY25sa09pb3lpeXAzVGxwcHdMSWpjZzJQRkpMUjY0NmdKWVBjYjBfZU01enNaRmI3ZG5PNlE?oc=5",
+   "source": "Yahoo Finance UK",
+   "date": "2026-12-25T13:06:00.000Z",
    "q": "SpaceX SPCX earnings"
   },
   {
@@ -239,6 +253,13 @@
    "q": "Tesla SpaceX merger"
   },
   {
+   "title": "TSLA Stock Quote Price and Forecast",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qejEtbzhHOHJnMXJRWUVEbUxyUFF0RnJuNEtEN0U4Mk4wTlIycHNTejNyYTJYQlRDMFRCMllMcGJtNV81S0RNME9IZFBSZkRJ?oc=5",
+   "source": "CNN",
+   "date": "2026-12-24T20:07:28.000Z",
+   "q": "Tesla TSLA earnings"
+  },
+  {
    "title": "Tesla (NASDAQ:TSLA) Edges Lower, Goodyear (NASDAQ:GT) Jumps as Forward Savings Lead Consumer Stock Moves",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSjhEdWpKQl9HNHlSQmN4dkJ2eF9INC14TUFzNmM0VmtrN1pydnlFRUZNWkdjdEx3UURTcTliZ1c1TEJNa1ptY2p4N0lkVDRCWi1tVktLb3pvTHo3ZjA3TTNYclh0dVk4N0lGb0ZmMWtNNzZTamg0VlFFMVZyZUZQSHhWWDBSQ3gyZUljRVp1MnFINUdtVFk5Z3B1SlZrRmtjRk13RUxWYXJhX0lyOThRNnpZTjlZS3F6aVJ0OXUwX1RtbWZ2U2NXN2l1OXJnNEk?oc=5",
    "source": "kalkine.ca",
@@ -251,6 +272,13 @@
    "source": "Yahoo Finance",
    "date": "2026-12-24T17:55:46.000Z",
    "q": "Tesla SpaceX merger"
+  },
+  {
+   "title": "Key Information You Need to Know About SpaceX Stock Lockup Expiry",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUGJpdFM5OFRlMlc5ck9QY1NmZm9sWENZX2dPU2w4eVNUS1gteC1yaXlsaC1YRzg2U0FaZFVMNW1Ddlo5SXdfNVJMWGhGbFpld3N0TThVelU1UUl0aTlzWk80WTRnMjNmX2VEZ1FleXBLT3ZMS3Q4RUpQVlhNaGNsQWl3UmtyRHFXcnRNNVlkRFJxaXNiTXJhRXZQaGhmNWJLR1Yxb2FjUDEtRGl1ME1mOWlueTBpWHR5bGpBLXVQRlBxZW8?oc=5",
+   "source": "TradingKey",
+   "date": "2026-12-24T17:23:15.000Z",
+   "q": "SpaceX SPCX lock-up"
   },
   {
    "title": "SpaceX (SPCX) Could Miss Musk’s AI Target and Still Beat Estimates",
@@ -282,8 +310,8 @@
   },
   {
    "title": "SpaceX (SPCX) Plans $250 Billion 2027 Chip Order As Its Biggest AI Bet Yet",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdTdRQlVfb2w4dWhXa2cxVjlLekdSWlhGMS16MVQ5Ujk3ZldTTTlHN3hJUVZSejljLUdkMm1nZ3ViTlY0Mm9yblZTZ1FPUXZxRkpCemhmVW51VVpBbEhVVlc2T3QwTkRvbWxHNXQwSENFOVZaWk9zbmd3bk9xZ2tBVDA3TG5wdVE0eXU4dlA4QlRRM3l3czFySQ?oc=5",
-   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUpMWUxXVDgtdnIzMWNQN3lXRlNnV05faHAzaEFpZkVwMWwwSmRCV24wWDVIQVB5WmlYUmNYTURtR0MxX0dSMFBQbnBvdjhXQ081U1pGTlA2V010Q3Q0eXJROHdmckpaVHlzS0RVWGNBdlcwUjJIN3JtUkJxbHpwVWJIclI?oc=5",
+   "source": "Yahoo Finance Singapore",
    "date": "2026-12-24T16:07:56.000Z",
    "q": "SpaceX SPCX earnings"
   },
@@ -334,34 +362,6 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55SGdMSDlvRG8wa1Mzdk1FeG9Udzh0NGlWdWxrOWxXdXI4UGxva2xnMHlWTXZaVG5fNy1rSjJMQUdtbG5LZllrVWJVdFlBTDE3Z1h3emlEdzFYaUw0NElUQi13?oc=5",
    "source": "theoptimist.news",
    "date": "2026-12-23T21:55:34.000Z",
-   "q": "SpaceX SPCX lock-up"
-  },
-  {
-   "title": "Musk: Tesla’s First Customer Cybercab “Delivered Itself, Naturally.” Now Tesla Has to Sell Thousands More",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcThMZTRMQnI4NWM5eThtQzVSSFZPQ1VDa2pzRkRhYTZyYURHbnBGTUNtRGg1aTFkSldPQlFHOG9mRWNFQndDS09YR0IwbUlMSE5seVIwbm1aR0daN1ctaHlNS19HbUxoejlUNWxPQ2l3MXFlQ0h3NTZhcmJtZUZaNWxoVGt1d3BtMkxpSmdVbzhxU0hzcmpoRHkycGNDLXhVcW5PWGRKaExZaUIzNldsQWYyQW11Nl83c1BVb1FFUENQWWM?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-23T20:23:08.000Z",
-   "q": "Tesla TSLA earnings"
-  },
-  {
-   "title": "Erste Upgrades SpaceX Stock, Pointing to a $100 Billion Revenue Target",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaFh4SE5pUDlEa2lmQkxnY3Q2ZUNRRHVHVll0X29zM2JSZm9KdEVkSDNUMVBnaU1JYkR4UWNGNjhWcmQ5b0RWc2RsWFZqb1NiS3hUblN3UGYwVlc0MkkxNklZUHdyOFEzNGp2d2xRT3VfeE5uTG5hYlM4Nlc2Q2lBRHpaWU51b0kxaDVIRF9CSHlTZkVsQ2t6ckhoaUZqZ1BCR3MwUHZiZXB0eFZKekprZjhiQjJDZUd6b3FidXhRREJwUHhzSlc0?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-23T20:20:34.000Z",
-   "q": "SpaceX SPCX earnings"
-  },
-  {
-   "title": "SpaceX Soars 5% as Ives Lifts Target to $250, Dubs It “The Landlord of the AI Buildout”",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdEhWLXBIUkRmMzhDUWJjQWF6U3dqQWJCZHNJbl9XdlVtMUdxdjZpbWFtdjFhQ0lDZFZULVBmZXh5SWdkU2VQOTQzV2ZBNlVKZ0VwcjZqRjhSdWZxWi1tMDh6VWRjcXF6Vi1sRmR3OFZJWUpFSi1ycFNKaXFFY2kxSEphQnI3dnpBNWFzNGkxTk5CVi1hc2FSNldYYm4zeDZkRjhFd0NSZDlxdnoz?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-23T18:23:55.000Z",
-   "q": "SpaceX SPCX earnings"
-  },
-  {
-   "title": "SpaceX Shares in Trump Accounts: Who Really Pays for the 21 December 2026 Gift?",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanBNNEN2QWZfZFh3RGlXUGJhcUZ6WnRZMFVobjNkcVZXREktM2NWLWktZmxscjNjcWFDMFdKaVBBa181WUxMMG5XSWU0TXVwcDJzWU9yZkYtNUU0WGFVdVpydWxROWNKcy1lQnF5Q1hWZWJZbzBmcjVBMW1Zbzk5ZzVZMy1VUEtIWFJj?oc=5",
-   "source": "Admirals",
-   "date": "2026-12-23T17:46:06.000Z",
    "q": "SpaceX SPCX lock-up"
   }
  ],
