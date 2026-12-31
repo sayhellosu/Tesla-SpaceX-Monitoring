@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:57:19.293Z",
+ "updated": "2026-12-31T03:47:56.071Z",
  "earnings": {
   "TSLA": {
    "Q3-2026": {
@@ -190,6 +190,20 @@
  ],
  "news": [
   {
+   "title": "Collapsed SpaceX Merger And AI Pivot Leave Tesla (NASDAQ: TSLA) Facing Worst Stock Year Since 2022",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ3RPbkRSb2pnZl85VGNpeld2WnZpZk1CMjI1LXp2Nl9jUkkwanRETERWa3U2cndzQ2JQaGxkVGJzYm9rMUVtMy1NN2R5ZEhHNGFFWmprUlQydVZocUpOd3dTM19RRlpTQVRMMnYtcmZBdXFvOHhoZGpvV051dVVZY3pBeF9lYjlSb1VoQW9OOWNxUEhHdFdPaC05RldCOWJ6cWJRNXhqamhXVGVEbHU4ZUZLMVJ6YURKcDUyN19tWUFBemtVMjN3WHlDMVh4NGtVLVpZa3B4Vk00YXJT?oc=5",
+   "source": "Foreign Policy Journal",
+   "date": "2026-12-31T03:11:00.000Z",
+   "q": "Tesla SpaceX merger"
+  },
+  {
+   "title": "Tesla Is Down 11% in 2026 While Amazon Is Up 21%: Which Is the Better Buy?",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN181bUNFc08tS20yZ0F2WV9tMFlscjZuVnMtV3VsdjhlOXY2UHdEbDZVN2hid2ZKYk8yU09qYlJZMFBCQXNFbm56ajRrTDI4dGh6SmtMNk51QXNSNFFrREg2NlVCZ0VfeGQ1YWs2TlZfSWFkQm9oOEhjRHFnODI1RVFCTU1reDBnR3drd1F3cllxdFRqSHVvUWIyTy1XR05lZW1QclppbHhVS3ZPalJrODhHVEFKZndqcXpXOFEyRXBLS2NCZm5QMl9sSWJTQkxldVBR?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-31T02:15:00.000Z",
+   "q": "Tesla TSLA earnings"
+  },
+  {
    "title": "Not Good: UBS’s Bullish SpaceX Model Shows “Only a 14% Pre-Tax” Return on Capital in 2030, per Jim Chanos",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdUZKa19VOVB4UXJoQ09PRy04UnRSQXhDMjNoWjJPX1FKMzAweEZpb2JCWE9ybjBsRmRPbTVjLXlRRFUwRHRLS3BpeFRUNGpmNHhCUzBDUWxxZ1ItODdiWklwWUtoNWhMM0Mya0dVVldXTE9vY0I5aUtMdWxOVXNMYkFxNmZJeUUwQV9OeFNJUDBuX2FGcElZRkZrRFQzbklTcnZOT1AxYURRanNJWGpMclNCaldKcTNIbVdkYl9za2lSUE0?oc=5",
    "source": "TIKR.com",
@@ -216,13 +230,6 @@
    "source": "Tesla North",
    "date": "2026-12-30T18:58:58.000Z",
    "q": "Tesla SpaceX merger"
-  },
-  {
-   "title": "Tesla Is Down 11% in 2026 While Amazon Is Up 21%: Which Is the Better Buy?",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbXZ4RmR6R3dZTUhYUXpRYkNkeTdoUGY5YmpNOWF6M1BxNW5DbjJnTEU2U2FqWUhvY3BCTkh5bGpvM0x5NkxWbE5vNFo1VFNhcW5hbFVkeTViaXVHZHBLOVMwNG5uM3FRNnljZm5qbURabFEwV1dxOXZTN1NUMERKYVhQamxLSFRuN2p6LUYxOFZlZzAxdVZ0cjN3bVJtWGdxUEhZUWoyS2h5cEM0Rjl6U3ktNmpjWFRhU25yRlgyajZCcHNGUDFyR2YxN0syVWozQkRueE9YVFBnRkxqX1hmLQ?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-30T16:28:59.000Z",
-   "q": "Tesla TSLA earnings"
   },
   {
    "title": "Jim Cramer Said to Dump Nvidia for SpaceX. Nvidia Is Up 14% Since, SPCX 5%",
@@ -356,13 +363,6 @@
    "source": "TIKR.com",
    "date": "2026-12-29T21:22:30.000Z",
    "q": "Tesla TSLA earnings"
-  },
-  {
-   "title": "Musk: Grok 4.8 Is “Just Beta Testing Within SpaceX, Tesla and Trusted Partners.” Anthropic Gets a Little More Time",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbXUtRUdBZDZOWkhtRVZoNlNGN1lGMmthYy1uSjl0YUM4U0k5Q2Nnb3ROOFZHQmlUUDNWTzBvd2VwZGc4OHoydS14SHVPRzh3Y3lPYmc2UHVNb2RGWWpKaS1NdGM3U19YNzV3bDRGSEQ3REkwZ0JDdl8ta0I3bk5TdlVZTmp1d250UU5FUVVERmw0T1VMRExVRXBXZUsyODdHZkxYNWtuZjRYM0I1NnJyRzB6RERIbHVoRS1PemwxNVdTaUpUMkZUNkV5U2ptMGpB?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-29T21:04:58.000Z",
-   "q": "SpaceX SPCX earnings"
   }
  ],
  "prices": {
